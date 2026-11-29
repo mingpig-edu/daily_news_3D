@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T03:44:29.051Z",
+  "model": null,
+  "models": {
+    "editorial": null
+  },
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2026-11-29",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（fetch failed）。",
+  "items": [
+    {
+      "title": "3D Printing News Briefs, November 28, 2026: Commercial Building, Electronics Assembly, & More",
+      "category": "軟件／開源",
+      "summary": "In this weekend’s 3D Printing News, we’ll start with additive construction from ICON, and then moving on to a software and LPBF collaboration between Oqton and Eplus3D. We’ll end with research into 3D printed electronic device assembly. ICON Starts Construction on Its Largest 3D ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/337717/3d-printing-news-briefs-11-28-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Paanduv adds part-scale analysis and WAAM simulation to AM PravaH v3.0",
+      "category": "軟件／開源",
+      "summary": "Indian engineering simulation software developer Paanduv Applications has released AM PravaH v3.0, introducing part-scale thermo-mechanical analysis, Wire Arc Additive Manufacturing (WAAM) simulation, and new scan-pattern generation tools for metal 3D printing. Named “Enchanting ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/paanduv-adds-part-scale-analysis-and-waam-simulation-to-am-pravah-v3-0-257497/"
+        }
+      ]
+    },
+    {
+      "title": "Fixing a Turbine Blade Instead of Replacing It: Fives AddUp and ADAXIS Show DED Repair",
+      "category": "材料",
+      "summary": "Fives AddUp and French software developer ADAXIS have formed a strategic partnership that makes ADAXIS’ AdaOne software compatible with AddUp’s BeAM 400 and BeAM 800 laser powder directed energy deposition (DED-LB/P) machines. Users of either machine can now prepare jobs, generat",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/fixing-a-turbine-blade-instead-of-replacing-it-fives-addup-and-adaxis-show-ded-repair-257531/"
+        }
+      ]
+    },
+    {
+      "title": "MIT’s 3D Printed Materials Keep Damage 37% More Spread Out, Mitigating Collapse",
+      "category": "材料",
+      "summary": "Researchers at MIT and Northeastern University have created a new class of 3D printed “scale-rich metamaterials” that replace a repeating unit cell with a disordered network of beams in many sizes. In compression and drop-weight tests, the polymer samples absorbed impacts and res",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/mits-3d-printed-materials-keep-damage-37-more-spread-out-mitigating-collapse-257507/"
+        }
+      ]
+    },
+    {
+      "title": "Bambu Lab Enters 3D Scanning With $1,699 S1 and Free Pro Editing Tools",
+      "category": "軟件／開源",
+      "summary": "Bambu Lab has launched the S1, its first 3D scanner, priced at $1,699 for a single unit. The wireless handheld device comes with Bambu Scan, a free application whose full editing and inspection toolset requires no separate license. The S1 pairs a blue laser with infrared structur",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/bambu-lab-enters-3d-scanning-with-1699-s1-and-free-pro-editing-tools-257522/"
+        }
+      ]
+    },
+    {
+      "title": "Sinto Exits 3DCERAM as Employees Take Over Ceramic AM Firm in Management Buyout",
+      "category": "材料",
+      "summary": "Four employees of 3DCERAM, the ceramic additive manufacturing (AM) company based in Bonnac-la-Côte, France, have proposed buying the business through a management buyout. Its current shareholders back the plan: the Sintokogio Group (Sinto) and founders Christophe Chaput and Richa",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/sinto-exits-3dceram-as-employees-take-over-ceramic-am-firm-in-management-buyout-257460/"
+        }
+      ]
+    },
+    {
+      "title": "JEOL Launches Electron Beam Metal 3D Printer for Tungsten 3D Printing: Technical Specifications and Pricing",
+      "category": "硬件／產業",
+      "summary": "JEOL Ltd. launched the JAM-5200EBMPlus, an electron beam metal 3D printer. The system offers four build units for different metals and build scales and introduces a scanning mode called Multi-Dot Scanning. An optional backscattered electron (BSE) monitoring system images every la",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/jeol-launches-electron-beam-metal-3d-printer-for-tungsten-3d-printing-technical-specifications-and-pricing-257439/"
+        }
+      ]
+    },
+    {
+      "title": "Push Button Metal: Timid",
+      "category": "軟件／開源",
+      "summary": "In a previous article, we looked at what is driving the new low-cost metal 3D printing market. Below-$100,000 diode lasers, gantry motion stages, software, and design will drive a growing market for low-cost metal systems. We’re seeing prices as low as $10,000 for kits, and this ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/333899/push-button-metal-timid/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 16
+}

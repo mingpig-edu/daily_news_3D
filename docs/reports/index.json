@@ -1,6 +1,14 @@
 {
-  "latest": "2026-11-28",
+  "latest": "2026-11-29",
   "reports": [
+    {
+      "date": "2026-11-29",
+      "file": "2026-11-29.json",
+      "generated_at": "2026-11-29T03:44:29.051Z",
+      "items": 8,
+      "model": null,
+      "mode": "basic-rss"
+    },
     {
       "date": "2026-11-28",
       "file": "2026-11-28.json",
