@@ -1,0 +1,165 @@
+{
+  "schema_version": 2,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:13:55.162Z",
+  "model": null,
+  "models": {
+    "editorial": null
+  },
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2026-11-30",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（fetch failed）。",
+  "items": [
+    {
+      "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
+      "category": "材料",
+      "summary": "Statistically speaking, you’re likely to own an automobile. If you don’t, feel free to skip reading and be smug in the comments, but those of us who do require two-tonne death machines to get around also know they need repairs from time to time. Some of those repairs involve thin",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/"
+        }
+      ]
+    },
+    {
+      "title": "3D Printing Hits a Different Note at Tate Modern",
+      "category": "材料",
+      "summary": "At London’s Tate Modern , visitors can now experience 3D printing in a slightly different way: through sound. Giant horns made with bamboo-based materials hang inside the museum’s famous Turbine Hall, where art, music, and technology come together in a new installation by Lebanes",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/337719/3d-printing-hits-a-different-note-at-tate-modern/"
+        }
+      ]
+    },
+    {
+      "title": "3D Printed Pocket Watch For People With Big Pockets",
+      "category": "材料",
+      "summary": "In this case, we mean “big pockets” quite literally — it wouldn’t cost much to print all the parts for [Nerd3D]’s 3D-printed pocket watch , but at the size of an extra-large apple, you’re going to need 2000s-era baggy cargo shorts to carry it. Those are back in style, right? If n",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "FDM",
+        "Resin"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/"
+        }
+      ]
+    },
+    {
+      "title": "TNB Remaco Reverse Engineers and 3D Prints Impeller with Meltio as Alternative to Two-Month Conventional Route",
+      "category": "材料",
+      "summary": "TNB Remaco, which supports power generation and oil and gas plants, has reverse engineered and 3D printed an open impeller for pumps and compressors using wire-laser metal deposition from Spanish manufacturer Meltio. The roughly 11 kg part was deposited in SS316L stainless steel ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/"
+        }
+      ]
+    },
+    {
+      "title": "Pratt & Whitney Develops Valox Drone and Munitions Engines Using 3D Printing That Can Make Parts in Under a Week",
+      "category": "硬件／產業",
+      "summary": "RTX business Pratt & Whitney is developing Valox, a family of lightweight engines for small munitions and uncrewed aircraft, using metal additive manufacturing (AM) and a suite of digital engineering tools. According to the company, the engines will produce 500 to 1,800 pounds of",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/pratt-whitney-develops-valox-drone-and-munitions-engines-using-3d-printing-that-can-make-parts-in-under-a-week-257386/"
+        }
+      ]
+    },
+    {
+      "title": "Geely Uses 3D Scanning to Measure Crash Deformation and Support Simulation Checks",
+      "category": "安全",
+      "summary": "Automaker Geely is using the FreeScan Trak Pro Series, an optical tracking 3D scanning system from SHINING 3D Metrology, to analyze how vehicle bodies deform in crash tests. The system is installed in the Precision Measurement Test Lab at the Geely Safety Centre, the automaker’s ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/geely-uses-3d-scanning-to-measure-crash-deformation-and-support-simulation-checks-257375/"
+        }
+      ]
+    },
+    {
+      "title": "3D Printing News Briefs, November 28, 2026: Commercial Building, Electronics Assembly, & More",
+      "category": "軟件／開源",
+      "summary": "In this weekend’s 3D Printing News, we’ll start with additive construction from ICON, and then moving on to a software and LPBF collaboration between Oqton and Eplus3D. We’ll end with research into 3D printed electronic device assembly. ICON Starts Construction on Its Largest 3D ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/337717/3d-printing-news-briefs-11-28-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Paanduv adds part-scale analysis and WAAM simulation to AM PravaH v3.0",
+      "category": "軟件／開源",
+      "summary": "Indian engineering simulation software developer Paanduv Applications has released AM PravaH v3.0, introducing part-scale thermo-mechanical analysis, Wire Arc Additive Manufacturing (WAAM) simulation, and new scan-pattern generation tools for metal 3D printing. Named “Enchanting ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/paanduv-adds-part-scale-analysis-and-waam-simulation-to-am-pravah-v3-0-257497/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 16
+}
