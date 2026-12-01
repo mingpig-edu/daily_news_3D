@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T11:50:32.426Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報（2026年12月1日）",
+  "summary": "今日 3D 列印焦點涵蓋桌面級工具切換新機發表、尖端核能耐熱材料突破，以及工業級高速雷射燒結與金屬增材維修技術的最新進展。",
+  "items": [
+    {
+      "title": "Bambu Lab 推出 P3C 多材料 3D 列印機，下放旗艦工具切換技術",
+      "category": "硬件",
+      "summary": "Bambu Lab 正式發表全新多材料桌面級 3D 列印機 P3C，定價 1,149 美元起。新機下放了定價 2,499 美元旗艦機 H3C 所採用的第三代 Swaptek 換頭系統，顯著降低多材料切換列印的門檻。此外，官方亦同步推出專為家庭與兒童設計的免費列印專案協作平台 MakerKids。",
+      "why_it_matters": "將過往高階專屬的工具切換架構降至主流消費級價位，預期將進一步普及多材料混合列印並改善耗材浪費問題。",
+      "tags": [
+        "Bambu Lab",
+        "P3C",
+        "多材料列印",
+        "工具切換",
+        "MakerKids"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/337814/bambu-lab-brings-flagship-3d-printing-to-half-the-price-and-targets-a-new-generation-of-makers/"
+        }
+      ]
+    },
+    {
+      "title": "ORNL 3D 列印鎢金屬組件成功抵受核聚變反應堆等離子體測試",
+      "category": "科研",
+      "summary": "美國橡樹嶺國家實驗室（ORNL）、北卡羅來納州立大學與 JEOL 合作，利用電子束粉末床熔融（EB-PBF）技術製造出全尺寸鎢製偏轉器瓦片。該批組件在 General Atomics 營運的 DIII-D 托卡馬克設施內，順利通過真實核聚變等離子體的高溫耐受測試。",
+      "why_it_matters": "實證了難熔金屬 3D 列印部件在高熱負荷核聚變環境下的實用性，為下一代清潔能源反應堆核心耐熱組件開闢新製程。",
+      "tags": [
+        "ORNL",
+        "EB-PBF",
+        "鎢金屬",
+        "核聚變",
+        "難熔金屬"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/ornls-3d-printed-tungsten-tiles-survive-live-plasma-in-nuclear-reactor-test-256285/"
+        }
+      ]
+    },
+    {
+      "title": "EOS 發表新型 HELIOR SLS 設備，零件成形效率提升 40%",
+      "category": "硬件",
+      "summary": "荷蘭製造服務商 Shapeways 在 EOS 最新款 HELIOR 選擇性激光燒結（SLS）設備正式上市前率先進行產線驗證，用於製造 PA12 尼龍無人機零件。實測顯示該設備較現行取代機型提升了 40% 的生產力，單一零件成形耗時從 8 分 45 秒縮減至剛過 6 分鐘。",
+      "why_it_matters": "SLS 設備列印效率的大幅提升可直接壓低單件工時與生產成本，加速工程塑膠積層製造走向規模化批量生產。",
+      "tags": [
+        "EOS",
+        "HELIOR",
+        "SLS",
+        "PA12",
+        "快速成型"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/eos-helior-makes-drone-parts-40-faster-for-shapeways-light-show-swarms-257425/"
+        }
+      ]
+    },
+    {
+      "title": "Oqton 推出 MOS 2.0 系統，新增本地部署支援工業積層製造量產",
+      "category": "軟件",
+      "summary": "積層製造軟件商 Oqton 發表新一代製造執行系統 MOS 2.0，首度在既有雲端方案外引進地端本地部署（on-premises）選項。該平台將製造執行、訂單管理與數碼倉儲整合於單一系統中，全面鎖定工業級積層製造的批量連線生產需求。",
+      "why_it_matters": "加入本地部署選項有助解除國防、航空航天等高機密工業對雲端資料外洩的合規疑慮，推動 AM 產線深度數碼化。",
+      "tags": [
+        "Oqton",
+        "MOS 2.0",
+        "MES",
+        "數碼倉儲",
+        "工業級軟件"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/oqton-launches-mos-2-0-for-connected-additive-manufacturing-production-257593/"
+        }
+      ]
+    },
+    {
+      "title": "Reinforce3D 推出 Delta Factory 自動化系統，推動連續纖維批量生產",
+      "category": "硬件",
+      "summary": "西班牙技術公司 Reinforce3D 發表名為 Delta Factory 的自動化系統，旨在將其連續纖維注入技術（CFIP）導入規模量產階段。設備採用重新設計的注入噴頭，官方稱纖維注入速度比現有設備加快高達十倍，顯著提升複合零件的成型效率。",
+      "why_it_matters": "連續纖維注入速度提升十倍有助攻克高強度複合材料 3D 列印生產過慢的障礙，大幅增強工業量產可行性。",
+      "tags": [
+        "Reinforce3D",
+        "Delta Factory",
+        "CFIP",
+        "連續纖維",
+        "複合材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/reinforce3d-target-composite-production-with-delta-factory-257601/"
+        }
+      ]
+    },
+    {
+      "title": "Fraunhofer ILT 研發 SCaRB 原位修復技術，省卻飛機起落架換件成本",
+      "category": "科研",
+      "summary": "德國 Fraunhofer ILT 成功研發專用於受損飛機起落架組件修復的 SCaRB 工藝。該技術結合極高速激光材料沉積（EHLA）與滾壓研磨輪，能夠在激光沉積金屬塗層的同一工步中即時完成表面滾壓機械修整，無需報廢原件。",
+      "why_it_matters": "同步沉積與機械壓光修整免去了耗時的後續精密加工程序，為高價值航空結構件提供了高效且具成本優勢的原位修復方案。",
+      "tags": [
+        "Fraunhofer ILT",
+        "SCaRB",
+        "EHLA",
+        "激光修復",
+        "航空航天"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/fraunhofer-ilt-repairs-landing-gear-without-replacing-it-257526/"
+        }
+      ]
+    },
+    {
+      "title": "One Click Metal 推出 PROline 改裝模組，金屬列印高度升級至 300 mm",
+      "category": "硬件",
+      "summary": "德國金屬 3D 列印設備商 One Click Metal 推出全新 EXTENDEDpro 成形模組，可將 PROline 機型的最大成型高度擴展至 300 mm。現有 PROline 機主可直接透過改裝套件進行升級，實際成型極限將視零件幾何特徵及金屬材料而定。",
+      "why_it_matters": "透過模組化改裝讓既有中小微型金屬 3D 列印設備擴展列印容量，降低用戶添置大型金屬設備的資本支出。",
+      "tags": [
+        "One Click Metal",
+        "PROline",
+        "金屬3D列印",
+        "硬件升級",
+        "EXTENDEDpro"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/one-click-metal-lets-proline-users-print-parts-up-to-300-mm-tall-with-a-retrofit-257430/"
+        }
+      ]
+    },
+    {
+      "title": "AML3D 接獲諾斯諾普格魯曼 220 萬澳元 ARCEMY X 金屬列印機訂單",
+      "category": "產業",
+      "summary": "澳洲大型金屬積層製造商 AML3D 宣布獲得 Northrop Grumman Marine Systems 首張直接採購訂單，合約金額約 220 萬澳元（約 155 萬美元）。訂單包含提供一台大型 ARCEMY X 電弧增材系統及兩年維護服務，專責支援美國海軍潛艇工業基地的部件製造。",
+      "why_it_matters": "標誌著線弧能量沉積（DED/WAAM）技術已實質切入核心軍工國防艦艇供應鏈，推動重工業關鍵備件快速製造。",
+      "tags": [
+        "AML3D",
+        "Northrop Grumman",
+        "ARCEMY X",
+        "WAAM",
+        "國防製造"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/aml3d-wins-au2-2m-arcemy-x-order-from-northrop-grumman-257605/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 18
+}
