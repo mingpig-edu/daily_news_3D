@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T18:12:57.782Z",
+  "model": "gemini-3.6-flash",
+  "models": {
+    "editorial": "gemini-3.6-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報：AMT 進入破產託管、美軍雙聚合物線材專利與模擬技術突破",
+  "summary": "今日情報聚焦後處理大廠 AMT 進入破產託管程序、美國陸軍取得可倍增層間強度的雙聚合物線材專利、Fraunhofer IGD 研發出提升 100 倍金屬列印模擬速度的新演算法，以及醫療與 AI 伺服器散熱應用的最新進展。",
+  "items": [
+    {
+      "title": "後處理設備廠商 AMT 進入破產託管 DyeMansion 接手客戶支援",
+      "category": "產業",
+      "summary": "英國 3D 列印後處理設備製造商 Additive Manufacturing Technologies（AMT）於 11 月 30 日正式進入破產託管程序，並即時停止營運。公司已公佈後續安排，將由同業 DyeMansion 以及 Hindsight Solutions 和 Leering Hengelo 等夥伴接管其 PostPro Pure 等產品線的客戶支援與服務。",
+      "why_it_matters": "產業後處理龍頭停業反映市場整合壓力，接手的服務方案有助現有用戶維持生產線運作。",
+      "tags": [
+        "AMT",
+        "DyeMansion",
+        "後處理",
+        "破產託管",
+        "PostPro"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/amt-enters-administration-as-dyemansion-secures-postpro-pure-support-rights-257649/"
+        }
+      ]
+    },
+    {
+      "title": "美國陸軍取得雙聚合物線材專利 能提升 3D 列印層間強度達一倍",
+      "category": "材料",
+      "summary": "美國陸軍作戰能力發展司令部陸軍研究實驗室（DEVCOM ARL）獲得一項新型熱塑性 3D 列印線材專利。該線材由兩種聚合物複合而成，實驗顯示能將列印件的層間結合強度提升高達一倍。實驗室目前正與德州線材商 ZYLtech 合作進行量產，目標是讓前線人員列印更高強度的裝備。",
+      "why_it_matters": "解決了 FDM 列印件 Z 軸強度較弱的傳統痛點，對於國防與工業級現場製造具有重大實質價值。",
+      "tags": [
+        "美軍",
+        "FDM",
+        "線材",
+        "材料科學",
+        "專利"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/u-s-army-patents-dual-polymer-filament-that-doubles-interlayer-strength-257513/"
+        }
+      ]
+    },
+    {
+      "title": "Fraunhofer IGD 開發全新演算法 金屬 3D 列印模擬速度加快 100 倍",
+      "category": "科研",
+      "summary": "德國 Fraunhofer IGD 於 Formnext 展覽展示專利幾何處理技術 Shape Dithering。該技術無需額外參數設定，能有效消除體素列印表面的階梯狀瑕疵，並使金屬 3D 列印的幾何模擬運算速度提升高達 100 倍。",
+      "why_it_matters": "大幅縮短切片與事前模擬時間，有助減少金屬列印的試錯成本並改善表面質素。",
+      "tags": [
+        "Fraunhofer",
+        "金屬3D列印",
+        "模擬",
+        "Shape Dithering",
+        "演算法"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-257388/"
+        }
+      ]
+    },
+    {
+      "title": "Rady 兒童醫院開源 ACES 髖關節 3D 影像分析軟件",
+      "category": "開源",
+      "summary": "加州 Rady 兒童醫院的 3D 影像與列印實驗室宣佈將其研發的 ACES（Acetabular Coverage Evaluation Software）分析軟件免費開源。該軟件能對 3D 醫療掃描影像進行深度分析，協助全球醫療團隊與研究人員評估髖關節發育不良等骨科疾病並規劃手術方案。",
+      "why_it_matters": "開源醫療 3D 影像工具可降低各國醫院的臨床研究與手術規劃門檻。",
+      "tags": [
+        "開源軟件",
+        "醫療應用",
+        "3D影像",
+        "骨科",
+        "Rady Childrens"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/337881/rady-childrens-3d-printing-lab-makes-hip-analysis-software-open-source/"
+        }
+      ]
+    },
+    {
+      "title": "易加三維攜手合作夥伴 累計獲 5 萬件 AI 伺服器水冷件訂單",
+      "category": "應用",
+      "summary": "金屬 3D 列印廠商易加三維（Eplus3D）與合作夥伴拓普光電（Toptra Laser）宣佈，用於 AI 伺服器的金屬 3D 列印液冷歧管累計訂單突破 50,000 件。該類組件具備複雜內部流道與薄壁結構，難以透過傳統加工製造，3D 列印成為關鍵量產手段。",
+      "why_it_matters": "展示金屬 3D 列印在 AI 算力中心散熱組件大規模量產中的實用性與商業價值。",
+      "tags": [
+        "易加三維",
+        "Eplus3D",
+        "AI伺服器",
+        "液冷歧管",
+        "金屬3D列印"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/eplus3d-secures-new-orders-for-50000-ai-server-cooling-parts-257642/"
+        }
+      ]
+    },
+    {
+      "title": "Velo3D 整合 PanX 模擬軟件 銅鎳合金金屬列印成功率達 91%",
+      "category": "軟件",
+      "summary": "金屬 3D 列印機廠商 Velo3D 發佈客戶項目數據，顯示在列印準備流程中整合 PanOptimization 的 PanX 模擬軟件後，12 次大型銅鎳合金列印中有 11 次一次成功。同時，工程人員的模擬準備作業時間降至 1 小時以下。",
+      "why_it_matters": "事前模擬可大幅降低高價值金屬材料列印失敗的風險，促進複雜合金零件的工業化應用。",
+      "tags": [
+        "Velo3D",
+        "PanX",
+        "金屬3D列印",
+        "銅鎳合金",
+        "模擬軟件"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/velo3d-reports-11-of-12-copper-nickel-builds-succeeded-on-first-attempt-after-integrating-panx-simulation-257381/"
+        }
+      ]
+    },
+    {
+      "title": "One Click Metal 推出擴充模組 PROline 金屬列印高度提升至 300mm",
+      "category": "硬件",
+      "summary": "德國金屬 3D 列印廠商 One Click Metal 推出全新 EXTENDEDpro 模組，將旗下的 PROline 金屬列印系統最大成型高度提升至 300 mm。現有 PROline 用戶可透過改裝升級此模組，以列印更高尺寸的金屬零件。",
+      "why_it_matters": "為入門級金屬 3D 列印設備提供靈活的硬件升級路徑，擴大零件加工尺寸範圍。",
+      "tags": [
+        "One Click Metal",
+        "PROline",
+        "金屬3D列印",
+        "硬件升級",
+        "EXTENDEDpro"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/one-click-metal-lets-proline-users-print-parts-up-to-300-mm-tall-with-a-retrofit-257430/"
+        }
+      ]
+    },
+    {
+      "title": "Shapeways 採用 EOS 新型 SLS 系統 HELIOR 生產效能提升 40%",
+      "category": "硬件",
+      "summary": "製造服務商 Shapeways 在 EOS HELIOR 雷射燒結（SLS）系統正式上市前率先進行測試生產，使用 PA12 尼龍材料製造無人機零件。報告顯示，新系統的生產效率比前代 EOS 機型提升 40%，單個零件製造時間由 8 分 45 秒縮短至約 6 分鐘。",
+      "why_it_matters": "展示次世代 SLS 硬件在提升高分子聚合物量產速度與降低單件成本上的明顯效益。",
+      "tags": [
+        "EOS",
+        "Shapeways",
+        "SLS",
+        "HELIOR",
+        "尼龍3D列印"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/eos-helior-makes-drone-parts-40-faster-for-shapeways-light-show-swarms-257425/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 22
+}
