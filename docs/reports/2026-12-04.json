@@ -1,25 +1,64 @@
 {
   "schema_version": 2,
   "date": "2026-12-04",
-  "generated_at": "2026-12-03T22:06:38.735Z",
-  "model": "gemini-3.8-flash",
+  "generated_at": "2026-12-04T11:32:03.128Z",
+  "model": "gemini-3.6-flash",
   "models": {
-    "editorial": "gemini-3.8-flash"
+    "editorial": "gemini-3.6-flash"
   },
   "generation_mode": "rss-plus-gemini",
-  "title": "3D 列印每日情報 (2026-12-04)",
-  "summary": "今日 3D 列印焦點涵蓋國防與航空金屬增材製造的重大進展，包括 Titomic 獲得高達 2.5 億美元國防外判合約、Tekna 與 Safran 簽署長期金屬粉末供應協議，以及美國陸軍取得可倍增層間結合強度的雙聚合物線材專利；同時，後處理設備大廠 AMT 進入破產託管，為產業鏈帶來震盪。",
+  "title": "3D 列印每日情報（2026-12-04）",
+  "summary": "今日重點聚焦於工業界重大變動與材料科研突破：後處理大廠 AMT 宣佈破產清算，相關 IP 及專利由 DyeMansion 接管；加州理工與哈佛團隊成功利用微藻研發出無石油成分的 3D 列印生物複合材料。此外，Titomic 與 3D Systems 分別獲得來自航空航天與國防領域的巨額裝備及採購訂單；開源社群亦推出結合 3D 列印與 ESP32 的機器狗開發套件。",
   "items": [
     {
-      "title": "Titomic 獲美國國防大廠高達 2.5 億美元巨額外判合約",
+      "title": "後處理廠商 AMT 宣佈破產清算，DyeMansion 收購其專利與技術",
       "category": "產業",
-      "summary": "澳洲金屬增材製造公司 Titomic 旗下全資子公司 Titomic USA，獲一家未公開名稱的美國主要航天與國防巨頭授予單一來源 IDIQ 外判合約，合約上限金額達 2.5 億美元（約合 3.75 億澳元）。該合約效期將持續至 2031 年 12 月 31 日。",
-      "why_it_matters": "反映國防軍工領域對金屬冷噴塗等積層製造技術的長期採納規模正顯著擴大。",
+      "summary": "英國 3D 列印後處理設備製造商 AMT (Additive Manufacturing Technologies) 於 2026 年 12 月初進入清算程序並即時停止營運。德國後處理專家 DyeMansion 隨後宣佈已收購 AMT 的完整專利組合、智慧財產權及蒸汽平滑（Vapor Smoothing）技術，其他業界公司亦已介入支援現有 AMT 設備的客戶。",
+      "why_it_matters": "標誌著工業級 3D 列印後處理市場迎來重大整合，現有客戶支援與技術專利走向備受業界關注。",
+      "tags": [
+        "AMT",
+        "DyeMansion",
+        "後處理",
+        "產業動態",
+        "收購"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338123/the-end-of-amt-and-what-comes-next/"
+        }
+      ]
+    },
+    {
+      "title": "加州理工與哈佛團隊以微藻研發 3D 列印生物複合材料",
+      "category": "科研",
+      "summary": "加州理工學院與哈佛大學研究人員成功利用普通小球藻（Chlorella vulgaris）與羥乙基纖維素（HEC）結合，開發出可進行 3D 列印的生物複合材料。該研究發表於《Advanced Materials》，採用直寫成型（DIW）技術可在室溫下打印出輕量化結構材料，無需依賴石油基化學品。",
+      "why_it_matters": "為永續材料與生物基 3D 列印提供無石油成分的全新綠色解決方案。",
+      "tags": [
+        "科研",
+        "加州理工",
+        "哈佛大學",
+        "生物材料",
+        "直寫成型",
+        "微藻"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/caltech-and-harvard-researchers-turn-microalgae-into-3d-printable-composites-257705/"
+        }
+      ]
+    },
+    {
+      "title": "Titomic 獲美國國防巨頭簽署高達 2.5 億美元冷噴塗 3D 列印合約",
+      "category": "產業",
+      "summary": "澳洲金屬 3D 列印公司 Titomic 的美國子公司 Titomic USA 獲一家大型美國航空航天與國防主承包商頒發單一來源 IDIQ 子合約，最高金額達 2.5 億美元（約 3.75 億澳元）。該合約期直至 2031 年 12 月 31 日，將為 Titomic 提供長期國防組件採購訂單。",
+      "why_it_matters": "展現了金屬冷噴塗 3D 列印技術在國防及航空航天領域大規模量產採購的商業潛力。",
       "tags": [
         "Titomic",
         "金屬3D列印",
         "國防",
-        "合約"
+        "產業動態"
       ],
       "sources": [
         {
@@ -29,34 +68,54 @@
       ]
     },
     {
-      "title": "後處理知名廠商 AMT 進入破產託管程序並停止營運",
-      "category": "產業",
-      "summary": "以 PostPro 化學平滑設備聞名的英國增材製造後處理廠商 Additive Manufacturing Technologies Limited（AMT）於 2026 年 11 月 30 日進入破產託管程序（Administration）並即時停止營運。官方宣佈由 DyeMansion、Hindsight Solutions 與 Leering Hengelo 等廠商接手提供後續客戶支援安排。",
-      "why_it_matters": "指標性後處理大廠的倒閉顯示增材製造供應鏈在擴張期仍面臨嚴峻的營運與財務整合考驗。",
+      "title": "3D Systems 斬獲 900 萬美元工業級 SLA 3D 列印機訂單",
+      "category": "硬件",
+      "summary": "美國 3D 列印製造商 3D Systems 宣佈獲得一份價值約 900 萬美元的多台 SLA 825 Dual 雙雷射光固化系統訂單。買家為一家大型航空航天與國防企業，此訂單為 3D Systems 歷史上規模最大的工業級列印機訂單之一。",
+      "why_it_matters": "突顯工業級大型光固化技術在航空與國防領域的強勁需求與大規模導入。",
       "tags": [
-        "AMT",
-        "DyeMansion",
-        "後處理",
-        "破產託管",
-        "產業動態"
+        "3D Systems",
+        "SLA",
+        "光固化",
+        "航空航天",
+        "硬件"
       ],
       "sources": [
         {
           "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/amt-enters-administration-as-dyemansion-secures-postpro-pure-support-rights-257649/"
+          "uri": "https://3dprintingindustry.com/news/3d-systems-lands-9-million-sla-825-dual-order-from-aerospace-and-defense-customer-257685/"
         }
       ]
     },
     {
-      "title": "Tekna 與法國 Safran 簽訂長期鈦及鋁合金粉末供應協議",
+      "title": "2026 年第三季 3D 列印市場規模達 45.8 億美元，金屬技術增長迅速",
+      "category": "產業",
+      "summary": "根據 Additive Manufacturing Research（AM Research）發布的最新市場數據，2026 年第三季全球 3D 列印市場規模達 45.8 億美元，同比增長 11.6%。雖然金屬增材製造市場的增長速度更快，但高分子聚合物（Polymer）市場規模依然顯著較大，佔據整體營收的主要部分。",
+      "why_it_matters": "數據反映 3D 列印市場整體穩健增長，且金屬與聚合物技術在不同應用領域各具市場優勢。",
+      "tags": [
+        "市場報告",
+        "AM Research",
+        "金屬3D列印",
+        "聚合物",
+        "產業趨勢"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338023/metal-gains-ground-but-polymers-still-dominate-the-q3-2026-am-market/"
+        }
+      ]
+    },
+    {
+      "title": "Tekna 與 Safran 簽訂長期鈦金屬及鋁合金粉末供應協議",
       "category": "材料",
-      "summary": "挪威與加拿大合資材料公司 Tekna 與法國航天巨頭 Safran 簽署長期供貨合約，提供 Ti-6Al-4V 鈦合金及 AlSi7Mg 鋁合金金屬粉末。此項協議為 Safran 將金屬 3D 列印零件推進至大規模量產階段鎖定了穩定的原料供應來源。",
-      "why_it_matters": "航天龍頭鎖定金屬粉末長期供應，標誌著航空關鍵積層製造零部件正式邁向規模化量產。",
+      "summary": "加拿大與挪威合資的材料公司 Tekna 宣佈與法國航空航天集團 Safran 簽署長期供應協議，為其提供 Ti-6Al-4V 鈦合金及 AlSi7Mg 鋁合金金屬粉末。此協議旨在確保 Safran 在將 3D 列印零件投入量產過程中的增材製造原材料供應安全。",
+      "why_it_matters": "標誌著航空航天產業 3D 列印零件正在從研發測試邁向穩定規模化量產階段。",
       "tags": [
         "Tekna",
         "Safran",
         "金屬粉末",
-        "航天",
+        "鈦合金",
+        "航空航天",
         "材料"
       ],
       "sources": [
@@ -67,96 +126,40 @@
       ]
     },
     {
-      "title": "美國陸軍取得專利：雙聚合物線材將 3D 列印層間強度提升一倍",
-      "category": "材料",
-      "summary": "美國陸軍戰鬥能力發展司令部陸軍研究實驗室（DEVCOM ARL）研發出一種由兩種聚合物組成的熱塑性 3D 列印線材並獲得專利。該實驗室指出，該複合線材可使列印件的層間結合強度提升一倍，目前正與德州線材廠 ZYLtech Engineering 合作推動量產。",
-      "why_it_matters": "解決了 FDM/FFF 技術長期以來的 Z 軸層間結合脆弱問題，有利於前線或工業高強度零件生產。",
-      "tags": [
-        "FDM",
-        "材料創新",
-        "聚合物線材",
-        "美國陸軍",
-        "專利"
-      ],
-      "sources": [
-        {
-          "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/u-s-army-patents-dual-polymer-filament-that-doubles-interlayer-strength-257513/"
-        }
-      ]
-    },
-    {
-      "title": "易加三維（Eplus3D）斬獲 5 萬套 AI 伺服器金屬散熱零件訂單",
-      "category": "應用",
-      "summary": "杭州金屬 3D 列印設備商易加三維（Eplus3D）聯手合作夥伴精準激光，累計獲得達 50,000 件用於 AI 伺服器的金屬 3D 列印液冷散熱歧管訂單。該類歧管具備複雜的內部微通道與薄壁密封結構，極難透過傳統加工方式製造。",
-      "why_it_matters": "展現金屬 3D 列印在大規模高階算力與 AI 硬件液冷架構量產中的核心競爭力。",
-      "tags": [
-        "Eplus3D",
-        "金屬3D列印",
-        "AI伺服器",
-        "散熱組件",
-        "工業量產"
-      ],
-      "sources": [
-        {
-          "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/eplus3d-secures-new-orders-for-50000-ai-server-cooling-parts-257642/"
-        }
-      ]
-    },
-    {
-      "title": "創想三維（Creality）進駐北美 Michaels 連鎖手作零售店",
-      "category": "硬件",
-      "summary": "消費級 3D 列印品牌創想三維（Creality）宣佈其 3D 列印機、掃描儀及耗材產品正式進駐北美大型連鎖手作藝術品零售商 Michaels 的特選實體門市與線上平台。Michaels 旗下於美國及加拿大擁有超過 1,300 家門市。",
-      "why_it_matters": "消費級 3D 列印硬件進一步跳脫純電子通路，全面深入大眾手作創作者與 DIY 零售市場。",
-      "tags": [
-        "Creality",
-        "Michaels",
-        "消費級3D列印",
-        "硬件通路"
-      ],
-      "sources": [
-        {
-          "title": "3DPrint.com",
-          "uri": "https://3dprint.com/338012/creality-arrives-at-michaels-bringing-3d-printing-to-makers-and-diy-creators/"
-        }
-      ]
-    },
-    {
-      "title": "Rady 兒童醫院開源 ACES 髖關節 3D 影像分析軟體",
+      "title": "開源 ESP32 機器狗項目推出，結合碳纖維與 3D 列印結構",
       "category": "開源",
-      "summary": "美國加州 Rady 兒童醫院的 3D 列印實驗室將其自主研發的髖臼覆蓋評估軟體（ACES）轉為開源專案。該軟體能直接從醫療掃描數據中分析 3D 影像，協助全球醫療人員與研究者精確掌握髖關節結構，用以支援髖關節發育不良等骨科治療計劃。",
-      "why_it_matters": "開源化醫療 3D 影像處理與分析工具，能大幅降低臨床手術規劃與定制化列印的前置門檻。",
+      "summary": "開發者 Blacksheep909 在 GitHub 開源了一套自製四足機器狗項目。該機器狗骨架由碳纖維管與生成式設計的 3D 列印連接件組成，配備 12 個 270 度伺服馬達，主控板採用 ESP32 DevkitC，並隨附完整的圖形化模擬與遙控套件。",
+      "why_it_matters": "為 Maker 社群提供了一款結構完整且具備模擬系統的低成本開源機器人開發平台。",
       "tags": [
-        "醫療應用",
-        "開源軟體",
-        "ACES",
-        "3D影像",
-        "骨科"
-      ],
-      "sources": [
-        {
-          "title": "3DPrint.com",
-          "uri": "https://3dprint.com/337881/rady-childrens-3d-printing-lab-makes-hip-analysis-software-open-source/"
-        }
-      ]
-    },
-    {
-      "title": "Maker 開源自製 ESP32 四足機械狗 Blacksheep909",
-      "category": "開源",
-      "summary": "Maker 開發者 Blacksheep909 於 GitHub 開源了一款平民化四足機械狗專案。該機器人骨架由碳纖維管搭配創成式設計的 3D 列印連接件構成，動力來自 12 組 270 度舵機，主控採用基於自訂 PCB 的 ESP32DevkitC，並配套提供完整的圖形化模擬與遙控套件。",
-      "why_it_matters": "結合創成式 3D 列印結構與廉價開源微控制器，降低了進階仿生機器人的 DIY 開發門檻。",
-      "tags": [
-        "開源硬件",
-        "Maker",
+        "開源",
+        "機器狗",
         "ESP32",
-        "機器人",
-        "3D列印設計"
+        "3D列印",
+        "Maker"
       ],
       "sources": [
         {
           "title": "Hackaday",
           "uri": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/"
+        }
+      ]
+    },
+    {
+      "title": "Futurewave 採用 SLS TPU 技術 3D 列印無螢幕健身手環",
+      "category": "應用",
+      "summary": "比利時產品創新工作室 Futurewave 發表名為「Lattice」的無螢幕健身手環概念項目。該手環的錶帶採用熱塑性聚氨酯（TPU）材料，通過選擇性雷射燒結（SLS）3D 列印技術實現一體成型設計，展現了柔性材料在可穿戴裝置中的直接製造潛力。",
+      "why_it_matters": "展示了 SLS 3D 列印技術在消費級柔性可穿戴產品一體化生產中的應用可能性。",
+      "tags": [
+        "SLS",
+        "TPU",
+        "可穿戴裝置",
+        "應用",
+        "一體成型"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695/"
         }
       ]
     }
@@ -198,5 +201,5 @@
       "error": null
     }
   ],
-  "candidate_count": 24
+  "candidate_count": 26
 }
