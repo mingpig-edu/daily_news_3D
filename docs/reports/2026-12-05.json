@@ -1,0 +1,206 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T04:22:00.688Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報 (2026-12-05)",
+  "summary": "今日焦點集中於工業後處理領域重組與大型國防及航天訂單：英國後處理大廠 AMT 宣告破產清算，相關專利及蒸氣平滑技術由競爭對手 DyeMansion 全面收購；Titomic 斬獲高達 2.5 億美元的美國國防增材製造分判合約；3D Systems 亦奪得 900 萬美元 SLA 工業機訂單。此外，學界成功利用微藻製成新型 3D 列印生物複合材料，航天金屬粉末供應鏈亦加速佈局。",
+  "items": [
+    {
+      "title": "後處理大廠 AMT 宣告破產清算，DyeMansion 收購其專利與化學蒸氣平滑技術",
+      "category": "產業",
+      "summary": "英國 3D 列印後處理設備商 Additive Manufacturing Technologies（AMT）於 12 月 1 日進入破產管理程序並即時停止營運。德國後處理專營商 DyeMansion 隨即宣佈全面收購 AMT 的專利組合、知識產權以及環保蒸氣平滑（green vapor smoothing）技術，市場上亦有其他廠商協助現有客戶維持機台運作。",
+      "why_it_matters": "標誌著工業 3D 列印後處理市場的重要重組，關鍵的化學蒸氣平滑技術整合成由單一歐洲龍頭主導。",
+      "tags": [
+        "AMT",
+        "DyeMansion",
+        "後處理",
+        "蒸氣平滑",
+        "破產收購"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338123/the-end-of-amt-and-what-comes-next/"
+        }
+      ]
+    },
+    {
+      "title": "Titomic 獲美國頂級國防主承包商批出高達 2.5 億美元獨家分判合約",
+      "category": "產業",
+      "summary": "澳洲金屬增材製造公司 Titomic 旗下美國子公司獲美國主要航天與國防主承包商授予獨家來源的 IDIQ 分判合約，合約上限金額達 2.5 億美元（約 3.75 億澳元）。該協議將持續至 2031 年底，為 Titomic 提供長期且具規模的國防製造業務。",
+      "why_it_matters": "冷噴塗增材製造技術在高端國防與航天供應鏈中獲得歷來最大規模的長期合約認可。",
+      "tags": [
+        "Titomic",
+        "冷噴塗",
+        "國防製造",
+        "航天",
+        "金屬3D列印"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/titomic-awarded-sole-source-subcontract-worth-up-to-250-million-by-leading-u-s-defense-prime-257662/"
+        }
+      ]
+    },
+    {
+      "title": "3D Systems 獲航天國防客戶 900 萬美元 SLA 825 Dual 設備大單",
+      "category": "產業",
+      "summary": "3D Systems 宣佈獲一家大型航天與國防企業採購多部 SLA 825 Dual-Laser 光固化 3D 列印系統，總值約 900 萬美元。這是該公司史上最大宗的工業機台訂單之一，設備將主要用於航天金屬精密鑄造的模具製造應用，預計於 2027 上半年完成交付。",
+      "why_it_matters": "凸顯大型雙雷射 SLA 系統在航空鑄造（如 QuickCast 工藝）中已進入成熟量產階段的商業吸引力。",
+      "tags": [
+        "3D Systems",
+        "SLA 825 Dual",
+        "金屬鑄造",
+        "航天國防",
+        "光固化"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-systems-lands-9-million-sla-825-dual-order-from-aerospace-and-defense-customer-257685/"
+        }
+      ]
+    },
+    {
+      "title": "加州理工與哈佛大學成功以淡水微藻開發 3D 列印生物複合材料",
+      "category": "科研",
+      "summary": "加州理工學院與哈佛大學研究團隊於《Advanced Materials》發表成果，成功以常見淡水小球藻（Chlorella vulgaris）作為結構材料原料。研究結合羥乙基纖維素（HEC），能在常溫下透過直接墨水書寫（DIW）技術進行 3D 列印，全程毋須使用任何石油基添加物即可製造出輕質生物複合材料。",
+      "why_it_matters": "為生物基結構材料提供全新可持續路徑，擺脫對化石合成樹脂的依賴，擴大常溫 DIW 列印的應用範圍。",
+      "tags": [
+        "加州理工",
+        "哈佛大學",
+        "微藻",
+        "生物複合材料",
+        "DIW",
+        "綠色材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/caltech-and-harvard-researchers-turn-microalgae-into-3d-printable-composites-257705/"
+        }
+      ]
+    },
+    {
+      "title": "Tekna 與法國航天巨頭賽峰簽署長期鈦合金及鋁合金粉末供應協議",
+      "category": "材料",
+      "summary": "金屬材料商 Tekna 宣佈與法國航天集團賽峰（Safran）簽署長期供貨協議，為其供應 Ti-6Al-4V 鈦合金及 AlSi7Mg 鋁合金 3D 列印金屬粉末。隨著賽峰逐步將 3D 列印零件推進至常規批量生產，該協議確保了關鍵原材料的穩定供應。",
+      "why_it_matters": "航天級金屬 3D 列印正由原型測試轉向大規模批量製造，促使頂級航空引擎廠商鎖定長遠粉末供應鏈。",
+      "tags": [
+        "Tekna",
+        "Safran",
+        "航天材料",
+        "鈦合金",
+        "鋁合金",
+        "金屬粉末"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/tekna-signs-long-term-titanium-and-aluminum-powder-supply-agreement-with-safran-257669/"
+        }
+      ]
+    },
+    {
+      "title": "加拿大 Equispheres 獲政府 400 萬加元資助以擴大國防金屬粉末產能",
+      "category": "材料",
+      "summary": "位於渥太華的高性能金屬粉末製造商 Equispheres 獲得安大略省聯邦經濟發展局旗下的「區域國防投資計劃」（RDII）資助 400 萬加元。此筆資金旨在支援本土先進金屬粉末供應鏈，滿足加拿大國防承包商對於關鍵材料自主化的增長需求。",
+      "why_it_matters": "反映西方國家正加速將增材製造金屬粉末視為國防戰略資源，以政策資金強化本土供應鏈韌性。",
+      "tags": [
+        "Equispheres",
+        "加拿大國防",
+        "金屬粉末",
+        "供應鏈韌性",
+        "增材製造"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/337934/ottawas-equispheres-gets-ca4m-from-canadian-government-for-metal-powders-capacity/"
+        }
+      ]
+    },
+    {
+      "title": "應對全球鎢供應緊縮，LaserBond 聯手澳洲大學研發雷射熔覆耐磨替代材料",
+      "category": "材料",
+      "summary": "鑑於全球鎢金屬供應吃緊引發材料成本上漲與供應風險，澳洲表面工程公司 LaserBond 聯手阿德萊德大學及斯威本科技大學，展開一項獲 15 萬澳元資助的研究項目。該團隊將針對採礦與製造業需求，開發可應用於雷射熔覆（Laser Cladding）的替代型耐磨碳化物塗層材料。",
+      "why_it_matters": "關鍵礦物地緣風險促使增材製造產業探索新型耐磨合金塗層，降低對特定稀有金屬的依賴。",
+      "tags": [
+        "LaserBond",
+        "雷射熔覆",
+        "鎢供應鏈",
+        "耐磨塗層",
+        "材料科研"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/laserbond-explores-carbide-alternatives-amid-tungsten-supply-chain-risks-257615/"
+        }
+      ]
+    },
+    {
+      "title": "美國海軍聖地牙哥基地運用 3D 列印重製停產艦艇備件並培訓水兵",
+      "category": "應用",
+      "summary": "美國海軍位於聖地牙哥的中級維修基地（SIMA）設立流動創新實驗室，全面運用增材製造技術重製已停產且無法自原有供應鏈採購的艦艇零件。同時，該基地亦展開常規培訓，直接訓練前線水兵掌握逆向工程、建模與列印替代備件的技能。",
+      "why_it_matters": "展示現場即時 3D 列印在解決老舊國防裝備「零件停產斷供」問題上的實戰價值，並推動前線維修去中心化。",
+      "tags": [
+        "美國海軍",
+        "國防應用",
+        "備件替換",
+        "現場製造",
+        "逆向工程"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/u-s-navys-sima-san-diego-uses-3d-printing-to-replace-obsolete-ship-parts-and-train-sailors-257673/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 23
+}
