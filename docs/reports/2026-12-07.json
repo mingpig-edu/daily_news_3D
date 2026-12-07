@@ -1,0 +1,185 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:15:45.361Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報：後處理大廠 AMT 結業專利售出，3D Systems 奪航天國防大單",
+  "summary": "本期重點關注後處理技術先驅 AMT 宣佈清盤並由競爭對手 DyeMansion 接手專利資產的產業震撼消息；同時 3D Systems 獲得價值 900 萬美元的工業級 SLA 設備訂單。學術與應用方面，美頂尖科研團隊成功利用淡水微藻開發新型室溫生物複合材料，高爾夫球巨頭 COBRA 及定格動畫名廠 LAIKA 亦分別展現了金屬列印與全彩 PolyJet 在消費及影視產業的成熟落地。",
+  "items": [
+    {
+      "title": "後處理大廠 AMT 進入清盤程序，DyeMansion 收購其全部專利與平滑技術",
+      "category": "產業",
+      "summary": "英國 3D 列印後處理設備龍頭 Additive Manufacturing Technologies (AMT) 於 12 月 1 日進入破產管理程序並即時停止營運，結束其全球部署逾 900 套系統的業務。德國後處理方案供應商 DyeMansion 隨即宣佈收購 AMT 的全部專利組合、知識產權以及綠色蒸氣平滑（green vapor smoothing）技術，市場亦有其他廠商協助現有客戶維持機台運作。",
+      "why_it_matters": "標誌著積層製造後處理市場迎來重大整合，關鍵化學平滑技術專利易手將重塑工業自動化後處理的競爭格局。",
+      "tags": [
+        "AMT",
+        "DyeMansion",
+        "後處理",
+        "蒸氣平滑",
+        "產業並購"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338123/the-end-of-amt-and-what-comes-next/"
+        }
+      ]
+    },
+    {
+      "title": "3D Systems 獲航天國防客戶 900 萬美元 SLA 825 Dual 設備大單",
+      "category": "產業",
+      "summary": "美國積層製造先驅 3D Systems 宣佈獲得未公開名稱之頂尖航天及國防企業採購合約，訂購多套 SLA 825 Dual-Laser 雙激光立體光刻系統，合約總值約 900 萬美元。該筆訂單為該公司歷來規模最大的工業級光固化設備訂單之一，主要用於航天金屬鑄造模具（QuickCast 熔模鑄造應用）。",
+      "why_it_matters": "反映國防與航天供應鏈對大型 SLA 高精度脫蠟鑄造技術的持續擴展與量產依賴。",
+      "tags": [
+        "3D Systems",
+        "SLA 825",
+        "航天國防",
+        "金屬鑄造",
+        "光固化"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-systems-lands-9-million-sla-825-dual-order-from-aerospace-and-defense-customer-257685/"
+        }
+      ]
+    },
+    {
+      "title": "加州理工與哈佛研發淡水微藻 3D 列印生物複合材料",
+      "category": "科研",
+      "summary": "加州理工學院（Caltech）與哈佛大學研究團隊在《Advanced Materials》發表新成果，利用小球藻（Chlorella vulgaris）結合羥乙基纖維素（HEC），成功配製出適用於結構件的生物複合材料。該技術採用直寫成型法（DIW）且於室溫下即可擠出成型，完全毋須依賴石油基聚合物。",
+      "why_it_matters": "為無石油基、可生物降解的環保積層製造耗材開闢了利用微生物生物質的全新科研路徑。",
+      "tags": [
+        "生物材料",
+        "DIW",
+        "加州理工",
+        "哈佛",
+        "微藻"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/caltech-and-harvard-researchers-turn-microalgae-into-3d-printable-composites-257705/"
+        }
+      ]
+    },
+    {
+      "title": "COBRA Golf 發表配備 3D 列印鈦合金打擊面之 SVT 一號木桿",
+      "category": "應用",
+      "summary": "COBRA Golf 宣佈其最新 SVT 一號木桿（Driver）已通過美國高爾夫球協會（USGA）規格認證，並將於 1 月正式發售，旗下簽約職業球員預計於明年賽季全面採用。該球桿搭載積層製造結合運算設計之鈦合金打擊面，目前該品牌已累積推出 26 款融入 3D 列印技術的高爾夫裝備。",
+      "why_it_matters": "顯示金屬 3D 列印與運算幾何設計在高階運動器材領域已全面轉化為主流商用標準配備。",
+      "tags": [
+        "COBRA Golf",
+        "金屬3D列印",
+        "鈦合金",
+        "運算設計",
+        "體育用品"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338070/cobra-golf-releases-driver-with-a-3d-printed-titanium-face/"
+        }
+      ]
+    },
+    {
+      "title": "亞太 AM 產業動態：PollyPolymer 融資破 5 億元、鉑力特與華曙高科擴大金屬產能",
+      "category": "產業",
+      "summary": "2026 年底亞太地區積層製造投資與量產動能顯著提升。中國高分子材料研發企業 PollyPolymer（聯泰科技旗下材料板塊等相關生態）完成 B+ 及 B2 輪逾 5 億元人民幣股權融資；華曙高科（Farsoon）則聯手 Stark Future 規劃建設專屬金屬 3D 列印生產線，同時印度市場亦斥資 7,500 萬美元推進火箭發動機金屬列印研發。",
+      "why_it_matters": "展現亞太地區資本正大規模回流至光固化工程材料研發及航天火箭等重工業量產場景。",
+      "tags": [
+        "PollyPolymer",
+        "華曙高科",
+        "資本融資",
+        "金屬列印",
+        "亞太市場"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338048/ampulse-asia-from-investment-to-ignition/"
+        }
+      ]
+    },
+    {
+      "title": "LAIKA 動畫工作室利用 PolyJet 全彩列印重塑定格動畫製作",
+      "category": "應用",
+      "summary": "知名定格動畫工作室 LAIKA 公開其大規模積層製造應用設施，展示如何利用全彩 PolyJet 3D 列印技術解決逐格人偶模型製作的痛點。傳統定格動畫每格需更換手工上色模型，成本高昂且耗時，透過 PolyJet 一體成型輸出極致色彩與細節的人偶面部及配件，已徹底革新傳統影視工藝。",
+      "why_it_matters": "實證了多材料全彩光敏樹脂噴射技術在影視特技與精密物理道具量產上的無可替代性。",
+      "tags": [
+        "PolyJet",
+        "LAIKA",
+        "定格動畫",
+        "全彩列印",
+        "影視應用"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/"
+        }
+      ]
+    },
+    {
+      "title": "Futurewave 發表以 SLS TPU 一體成型之無螢幕健身手環",
+      "category": "應用",
+      "summary": "比利時創新硬體設計工作室 Futurewave 發表概念產品「Lattice」無螢幕健身追蹤器。該裝置的手環部分採用選擇性激光燒結（SLS）技術，使用熱塑性聚氨酯（TPU）材料進行單件一體成型列印，旨在探索微結構晶格設計在穿戴式人體工學及透氣性上的優勢。",
+      "why_it_matters": "突顯了彈性體粉末床熔融技術在消費電子一體化穿戴結構中的產品化潛力。",
+      "tags": [
+        "SLS",
+        "TPU",
+        "穿戴裝置",
+        "晶格結構",
+        "設計創新"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 15
+}
