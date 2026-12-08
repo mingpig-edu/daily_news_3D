@@ -1,0 +1,160 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:11:39.814Z",
+  "model": null,
+  "models": {
+    "editorial": null
+  },
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2026-12-08",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（fetch failed）。",
+  "items": [
+    {
+      "title": "AM in the World: the Social Contradictions of Building Better Humanoids",
+      "category": "硬件／產業",
+      "summary": "I’m finding it more and more necessary to bring up that the additive manufacturing (AM) industry is part of the manufacturing sector. You’d think this wouldn’t be so hard to remember given the inclusion of the word ‘manufacturing’ in the term. But in the end, it’s not so surprisi",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338253/am-in-the-world-the-social-contradictions-of-building-better-humanoids/"
+        }
+      ]
+    },
+    {
+      "title": "A 3D Bioprinting Pen Could One Day Help Surgeons Rebuild Bone",
+      "category": "材料",
+      "summary": "Researchers in South Korea are developing a handheld device that could one day 3D print living cells directly into an injured bone. Instead of preparing biological materials in a lab and transferring them to a patient, the device could let doctors prepare and print living cells r",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338235/a-3d-bioprinting-pen-could-one-day-help-surgeons-rebuild-bone/"
+        }
+      ]
+    },
+    {
+      "title": "Enabling hope 9000 miles away",
+      "category": "硬件／產業",
+      "summary": "e ‑ NABLE is a proud co-initiator of the Make for Good: Accessibility Design Contest . When you purchase through affiliate links in this article, 6% of your transaction goes directly toward helping us build a more accessible world. Contributed by Anh-Quan Nguyen, M.D. In a town j",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "Bambu Lab Blog",
+          "uri": "https://blog.bambulab.com/enabling-hope-9000-miles-away/"
+        }
+      ]
+    },
+    {
+      "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
+      "category": "軟件／開源",
+      "summary": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance imaging (MRI) scanners. Controlling the spin of singular atoms on a surf",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/"
+        }
+      ]
+    },
+    {
+      "title": "LinuxRunner Brings Linux to Modern iPhones",
+      "category": "軟件／開源",
+      "summary": "As much as we would all enjoy a quality open source Linux phone whose functions work out-of-the-box without any hassle, we’re mostly stuck with various Android phones with locked bootloaders and the notoriously closed iPhone, or otherwise a 2008-like experience on the few Linux p",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "開源"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/07/linuxrunner-brings-linux-to-modern-iphones/"
+        }
+      ]
+    },
+    {
+      "title": "INTERVIEW: Carbon’s consumer growth strategy: build demand, then scale production",
+      "category": "硬件／產業",
+      "summary": "At Formnext 2026, Carbon’s CTO Jason Rolland discussed tenfold growth in helmet volumes, a million-saddle milestone and the shift towards developing products with brands. Carbon’s consumer products strategy increasingly starts with designing something a brand can sell. The compan",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/interview-carbons-consumer-growth-strategy-build-demand-then-scale-production-257772/"
+        }
+      ]
+    },
+    {
+      "title": "Low-Cost 3D Printer Modified for Hospital Bioprinting and PCL Scaffolds by LMU Munich Researchers",
+      "category": "應用／科研",
+      "summary": "Researchers at LMU University Hospital in Munich have modified a commercially available desktop 3D printer into an enclosed hybrid additive manufacturing (AM) system. It prints polymer scaffolds and cell-laden hydrogels inside its own filtered chamber, which also has UV-C deconta",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/low-cost-3d-printer-modified-for-hospital-bioprinting-and-pcl-scaffolds-by-lmu-munich-researchers-257734/"
+        }
+      ]
+    },
+    {
+      "title": "SnowX to Launch SnowPod Desktop Metal 3D Printer on Kickstarter in 24 Hours, with $10,000 Live Launch Giveaway",
+      "category": "應用／科研",
+      "summary": "SnowX is officially bringing its SnowPod desktop metal 3D printer to Kickstarter on December 8 . Designed to bring industrial SLM (Selective Laser Melting) metal 3D printing into a more accessible desktop format, SnowPod opens up new possibilities for individual creators, designe",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338201/snowx-to-launch-desktop-metal-3d-printer-on-kickstarter-december-8-with-10000-live-giveaway/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 22
+}
