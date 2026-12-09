@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:40:59.303Z",
+  "model": "gemini-3.6-flash",
+  "models": {
+    "editorial": "gemini-3.6-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報：Stratasys 取消 Markforged 收購案、ADDMAN 擴充金屬機隊與新型無毒光引發劑",
+  "summary": "今日 3D 列印領域重點包含產業重大異動與新技術突破：Stratasys 與 Nano Dimension 宣佈終止收購 Markforged；ADDMAN 訂購 21 台 EOS 金屬 3D 列印機擴展航天產線；南洋理工大學研發新型無毒光引發劑應對全球 TPO 禁令；此外，SnowX 推出桌上型金屬 SLM 列印機，聖地牙哥兒童醫院則開源了 ACES 髖關節 STL 模型分析軟件。",
+  "items": [
+    {
+      "title": "Stratasys 與 Nano Dimension 協議取消 4250 萬美元收購 Markforged 交易",
+      "category": "產業",
+      "summary": "Stratasys 與 Nano Dimension 宣佈共同終止收購 Markforged 的 4,250 萬美元協議。雙方表示，評估後認為取得監管機構批准所需的時間將遠超預期，因此決定放棄該項交易。",
+      "why_it_matters": "反映出當前 3D 列印產業整合面對日益嚴格的監管審查與市場不確定性。",
+      "tags": [
+        "Stratasys",
+        "Nano Dimension",
+        "Markforged",
+        "產業動態",
+        "收購案"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/336846/stratasys-and-nano-dimension-cancel-42-5m-markforged-deal/"
+        }
+      ]
+    },
+    {
+      "title": "新加坡南洋理工大學研發無毒光引發劑 應對 TPO 及 BAPO 禁令",
+      "category": "材料",
+      "summary": "隨着全球多個地區因健康疑慮陸續禁用 TPO 與 BAPO 光引發劑，新加坡南洋理工大學（NTU）研究團隊成功研發新型芳基二氮雜環丙烷（aryl diazirine）光引發劑。實驗顯示，該化合物的水溶性版本對人類皮膚細胞無害。",
+      "why_it_matters": "為光固化 3D 列印（SLA/MSLA）提供符合安全法規的新型替代材料方案。",
+      "tags": [
+        "光固化",
+        "3D列印材料",
+        "光引發劑",
+        "NTU",
+        "材料科學"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/ntu-develops-non-toxic-photoinitiators-as-tpo-and-bapo-bans-spread-257752/"
+        }
+      ]
+    },
+    {
+      "title": "ADDMAN 增購 21 台 EOS 金屬 3D 列印機 大幅擴充航空與國防產能",
+      "category": "產業",
+      "summary": "美國製造商 ADDMAN 宣佈將於 2027 年引入 21 台 EOS 及 AMCM 的金屬 3D 列印機，包括 20 台 EOS M 400-4 與 1 台大尺寸 AMCM M 4K 系統。此舉旨在滿足航天及國防客戶對金屬零件日益增長的需求。",
+      "why_it_matters": "此訂單將使 ADDMAN 擁有全球規模最大的金屬積層製造設備陣容之一。",
+      "tags": [
+        "ADDMAN",
+        "EOS",
+        "金屬3D列印",
+        "航天國防",
+        "積層製造"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338365/fda-clearance-for-3d-orthopedic-psi-and-surgical-planning/"
+        }
+      ]
+    },
+    {
+      "title": "SnowX 推出 SnowPod 桌上型金屬 SLM 3D 列印機",
+      "category": "硬件",
+      "summary": "SnowX 於 Kickstarter 平台發起 SnowPod 籌款項目，旨在將工業級選擇性雷射熔融（SLM）金屬 3D 列印技術縮小至桌上型規格。該設備可應用於首飾、牙科組件、功能性原型及專用工具製造。",
+      "why_it_matters": "大幅降低了個人創客與小型工作室自行生產真實金屬零件的門檻。",
+      "tags": [
+        "SnowX",
+        "SnowPod",
+        "金屬3D列印",
+        "SLM",
+        "桌上型3D列印機"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338201/snowx-to-launch-desktop-metal-3d-printer-on-kickstarter-december-8-with-10000-live-giveaway/"
+        }
+      ]
+    },
+    {
+      "title": "聖地牙哥兒童醫院開源 ACES 髖關節 STL 模型分析工具",
+      "category": "開源",
+      "summary": "聖地牙哥 Rady Children's Health 宣佈開源其內部研發的髖關節覆蓋率評估軟件 ACES（Acetabular Coverage Evaluation Software）。全球醫院及研究團隊現可直接下載並處理 STL 3D 模型進行臨床分析與二次開發。",
+      "why_it_matters": "開源醫療級 3D 模型分析工具推動了兒科骨科數位化診療與科研合作。",
+      "tags": [
+        "開源軟件",
+        "STL",
+        "醫療應用",
+        "ACES",
+        "3D模型分析"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/pediatric-hospital-open-sources-hip-analysis-tool-that-works-on-stl-models-257744/"
+        }
+      ]
+    },
+    {
+      "title": "南韓首爾科技大學研發 Biowork Pen 手持式生物 3D 列印筆",
+      "category": "科研",
+      "summary": "首爾科技大學研究團隊開發出名為 Biowork Pen 的手持設備，可在單一步驟內混合、刺激並噴塗含有活細胞的生物墨水。該技術未來有助外科醫生在手術中直接將細胞 3D 列印至受傷骨骼部位，促進骨組織再生。",
+      "why_it_matters": "為術中即時（in-situ）骨骼修復與原位生物列印帶來全新可行方案。",
+      "tags": [
+        "生物3D列印",
+        "Biowork Pen",
+        "醫療科研",
+        "生物墨水",
+        "骨骼再生"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338235/a-3d-bioprinting-pen-could-one-day-help-surgeons-rebuild-bone/"
+        }
+      ]
+    },
+    {
+      "title": "nurb 發佈免費 iOS 應用程式 支援 AI 對話生成 3D 列印零件",
+      "category": "軟件",
+      "summary": "nurb 推出 1.2.0 版本 iPhone 及 iPad 應用程式，使用者可透過文字輸入、語音或相片向 AI 智能助手提出需求，即時生成並預覽 3D 可列印零件。該 App 作為桌面端配套工具，可直接將設計匯入切片或列印流程。",
+      "why_it_matters": "利用 AI 對話簡化 3D 建模流程，提升流動裝置設計與 3D 列印的整合度。",
+      "tags": [
+        "nurb",
+        "AI建模",
+        "iOS應用",
+        "3D設計",
+        "切片工具"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/"
+        }
+      ]
+    },
+    {
+      "title": "美國國防部資助 750 萬美元項目 實現加密 3D 列印檔案遠端安全傳輸",
+      "category": "安全",
+      "summary": "美國國防製造與加工中心（NCDMM）獲得 750 萬美元合約，研究如何將受智慧財產權保護的加密積層製造檔案安全傳送至各地分散的 3D 列印設備，滿足國防組件的按需生產需求。",
+      "why_it_matters": "解決了分散式製造中數據安全與智慧財產權保護的核心瓶頸。",
+      "tags": [
+        "NCDMM",
+        "數據安全",
+        "分散式製造",
+        "國防應用",
+        "積層製造"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/ncdmm-leads-7-5m-army-initiative-to-stream-encrypted-part-files-to-distributed-3d-printers-257760/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 23
+}
