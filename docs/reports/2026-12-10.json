@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T11:16:47.314Z",
+  "model": null,
+  "models": {
+    "editorial": null
+  },
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2026-12-10",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（fetch failed）。",
+  "items": [
+    {
+      "title": "Inside the 3D Printed Drones Built to Fly Into Tornadoes",
+      "category": "硬件／產業",
+      "summary": "A small team of engineers, meteorologists, and competitive drone pilots in the United States is intentionally flying drones into tornadoes. Their goal is to collect scientific data from inside some of the most violent weather systems on Earth. More than 50% of each drone is 3D pr",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338450/inside-the-3d-printed-drones-built-to-fly-into-tornadoes/"
+        }
+      ]
+    },
+    {
+      "title": "When every millimeter counts: how Bambu Lab printers help surgeons in Zhengzhou plan their operations",
+      "category": "材料",
+      "summary": "For years, medical 3D printing has lived in two separate worlds. On one side are industrial systems: large, costly machines run by specialist engineers, producing certified medical devices and metal implants. On the other are clinicians, who need patient-specific tools quickly, o",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Bambu Lab",
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "Bambu Lab Blog",
+          "uri": "https://blog.bambulab.com/when-every-millimeter-counts-how-bambu-lab-printers-help-surgeons-in-zhengzhou-plan-their-operations/"
+        }
+      ]
+    },
+    {
+      "title": "The best desktop FFF 3D printers of 2026: The 3DPI Awards Shorlist",
+      "category": "材料",
+      "summary": "Competition in desktop fused filament fabrication (FFF) is extending beyond printing speed and affordability toward automated filament handling, material efficiency, and the processing of engineering polymers. According to an AMPOWER desktop 3D printing market study, worldwide de",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "FDM",
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/the-best-desktop-fff-3d-printers-of-2026-the-3dpi-awards-shorlist-290181/"
+        }
+      ]
+    },
+    {
+      "title": "Johns Hopkins develops 3D printing method for 27-micron walls",
+      "category": "材料",
+      "summary": "Researchers at Johns Hopkins University have developed a material extrusion 3D printing process capable of producing walls as thin as 27 micrometers while reducing surface imperfections, such as roughness and waviness, by up to 78%. Announced by the university on November 23, the",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/"
+        }
+      ]
+    },
+    {
+      "title": "Metal Powder Works secures AU$7.5M to expand powder production",
+      "category": "材料",
+      "summary": "Australian-listed metal powder manufacturer Metal Powder Works (MPW) has secured firm commitments to raise AU$7.5 million (US$4.94 million) through a share placement to install eight additional NextGen production units, expanding its manufacturing capacity for conventional powder",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/metal-powder-works-secures-au7-5m-to-expand-powder-production-290185/"
+        }
+      ]
+    },
+    {
+      "title": "Printable CoreXY Demo Shows You The Ropes",
+      "category": "材料",
+      "summary": "Seems like all the cool kids are using CoreXY movement on their 3D printers, and for good reason. But for all the advantages CoreXY has over the “old school” Cartesian design, simplicity isn’t one of them. Understanding how all the pulleys and overlapping belts translate the rota",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Resin",
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/"
+        }
+      ]
+    },
+    {
+      "title": "INTERVIEW: Lynxel targets engineering resins and full-colour printing with membrane-based desktop system",
+      "category": "材料",
+      "summary": "Lynxel is preparing to launch a desktop resin 3D printing system that carries material on a moving membrane, an approach its co-founder and chief executive, Henry Zhou, says will allow it to process more viscous formulations. The company plans to offer single-colour and full-colo",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Resin",
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/interview-lynxel-targets-engineering-resins-and-full-colour-printing-with-membrane-based-desktop-system-290164/"
+        }
+      ]
+    },
+    {
+      "title": "Hi3D AI V3.0 Flash Generates 3D Models in 18 Seconds for Under a Cent",
+      "category": "軟件／開源",
+      "summary": "If you’ve spent any time around desktop 3D printing, you know the bottleneck has shifted. The printer is no longer the slow part. Much of the friction is upstream, in turning a reference image into a printable model without hours in sculpting software or paying tens of cents per ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/hi3d-ai-v3-0-flash-generates-3d-models-in-18-seconds-for-under-a-cent-290157/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 24
+}
