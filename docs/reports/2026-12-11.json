@@ -1,0 +1,171 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T12:01:38.880Z",
+  "model": null,
+  "models": {
+    "editorial": null
+  },
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2026-12-11",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（fetch failed）。",
+  "items": [
+    {
+      "title": "Underwater 3D Printing of Concrete Using Local Sand, Clay and Seawater",
+      "category": "材料",
+      "summary": "Researchers at Missouri University of Science and Technology (Missouri S&T) have finished a collaborative project on the technical problems of 3D printing concrete underwater. The work supports a goal of the Defense Advanced Research Projects Agency (DARPA): a printing process th",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/"
+        }
+      ]
+    },
+    {
+      "title": "Electroninks Launches Spray-Coatable Gold Ink for Aerospace Ceramics",
+      "category": "應用／科研",
+      "summary": "Austin-based Electroninks makes metal complex inks for additive manufacturing (AM) and semiconductor packaging. The company has introduced RAD16-0002, a particle-free gold conductive ink for spray coating alumina and other ceramics used in aerospace. The ink is based on metal-org",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/electroninks-launches-spray-coatable-gold-ink-for-aerospace-ceramics-290239/"
+        }
+      ]
+    },
+    {
+      "title": "Nexus Additive Raises $4.6M for AI Defect Detection in Metal 3D Printing",
+      "category": "材料",
+      "summary": "Nexus Additive, a UK software developer that also trades as NexusAM, has closed a $4.6 million seed round to accelerate commercialization of its AI-based quality assurance (QA) platform for metal additive manufacturing (metal AM). The software analyzes sensor data in real time as",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/nexus-additive-raises-4-6m-for-ai-defect-detection-in-metal-3d-printing-290284/"
+        }
+      ]
+    },
+    {
+      "title": "TCT Asia 2027: Connect Your AM Business with the Fast Growing Manufacturing Market",
+      "category": "材料",
+      "summary": "Additive manufacturing is moving beyond prototyping and into a wider range of production environments. Across aerospace, healthcare, automotive and consumer electronics, manufacturers are exploring how 3D printing can support complex parts, customised products, tooling and more f",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338413/tct-asia-2027-connect-your-am-business-with-the-fast-growing-manufacturing-market/"
+        }
+      ]
+    },
+    {
+      "title": "REVIEW: SUNLU and INSLOGIC FilaDC i10 Keeps Ten Spools Print-Ready Without Heat",
+      "category": "材料",
+      "summary": "In this review we take a deeper look at the FilaDC i10, a ten-spool filament dehumidifying cabinet developed jointly by SUNLU and INSLOGIC. The i10 provides a novel approach, rather than heating filament like a conventional dryer, the i10 circulates air inside a sealed cabinet th",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/review-sunlu-and-inslogic-filadc-i10-keeps-ten-spools-print-ready-without-heat-290204/"
+        }
+      ]
+    },
+    {
+      "title": "Australia Boosts 3D Printing for Munitions With $10 Million Grant",
+      "category": "材料",
+      "summary": "Australia’s Queensland state government has given NIOA a $10 million (A$15 million) grant. NIOA is an Aussie politician-friendly munitions firm that produces 155 mm artillery shells, and is maybe best known for buying US firearms manufacturer Barrett . The company also owns the A",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Resin",
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338092/australia-boosts-3d-printing-for-munitions-with-10-million-grant/"
+        }
+      ]
+    },
+    {
+      "title": "Where Does Additive Manufacturing Fit into the Physical AI Investment Cycle?",
+      "category": "材料",
+      "summary": "Michael Petch at 3D Printing Industry wrote an article a couple of months back about Sifted Summit 2026 , the London startup conference, and its focus on physical AI . It’s well-worth reading the whole article, but this point really stood out to me: “The valuable dataset is what ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338328/where-does-am-fit-into-the-physical-ai-investment-cycle/"
+        }
+      ]
+    },
+    {
+      "title": "Inside the 3D Printed Drones Built to Fly Into Tornadoes",
+      "category": "硬件／產業",
+      "summary": "A small team of engineers, meteorologists, and competitive drone pilots in the United States is intentionally flying drones into tornadoes. Their goal is to collect scientific data from inside some of the most violent weather systems on Earth. More than 50% of each drone is 3D pr",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Bambu Lab"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338450/inside-the-3d-printed-drones-built-to-fly-into-tornadoes/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 23
+}
