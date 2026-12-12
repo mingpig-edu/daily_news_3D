@@ -1,0 +1,197 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:19:05.593Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報 (2026-12-12)",
+  "summary": "今日情報聚焦金屬積層製造質檢、超微細列印技術突破與新型材料進展。英國 Nexus Additive 完成 460 萬美元種子融資，利用 AI 實時監控金屬列印缺陷；約翰霍普金斯大學開發出可列印 27 微米薄壁的線條擠出新技術；此外，航天級高溫導電金墨水、薄膜式全彩光固化設備及 AI 快速建模工具亦有重大動態。",
+  "items": [
+    {
+      "title": "Nexus Additive 獲 460 萬美元融資，以 AI 實時監測金屬 3D 列印缺陷",
+      "category": "產業",
+      "summary": "英國軟件開發商 Nexus Additive（NexusAM）完成 460 萬美元種子輪融資，以加快其金屬積層製造 AI 品控平台的商業化。該系統能在金屬雷射粉末床熔融（LPBF）成形過程中實時分析感應器數據，並在缺陷形成時即刻標記。該技術旨在降低金屬列印依賴傳統試片及昂貴 CT 斷層掃描的檢測成本與工時。",
+      "why_it_matters": "實時原位監控有助大幅壓低航天及高端工業金屬列印的後期質檢成本與廢品率。",
+      "tags": [
+        "金屬3D列印",
+        "LPBF",
+        "人工智能",
+        "品質檢測",
+        "融資"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/nexus-additive-raises-4-6m-for-ai-defect-detection-in-metal-3d-printing-290284/"
+        }
+      ]
+    },
+    {
+      "title": "約翰霍普金斯大學研發 LE3DP 技術，實現 27 微米超薄壁擠出列印",
+      "category": "科研",
+      "summary": "約翰霍普金斯大學研究團隊發表名為「線條擠出 3D 列印」（LE3DP）的材料擠出新方法。該技術結合特殊設計的噴嘴與凝膠支撐浴，能成形薄至 27 微米的壁厚結構。新製程同時將粗糙度與波紋度等表面瑕疵降低高達 78%，大幅提升微型結構的成形精度。",
+      "why_it_matters": "突破了傳統材料擠出成形的解析度極限，為精密微結構與高表面質素零件製造開創新途徑。",
+      "tags": [
+        "科研突破",
+        "微米級列印",
+        "材料擠出",
+        "表面精度"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/"
+        }
+      ]
+    },
+    {
+      "title": "Electroninks 推出航天陶瓷專用 RAD16-0002 導電金墨水",
+      "category": "材料",
+      "summary": "總部位於奧斯汀的 Electroninks 發表專為航天氧化鋁及其他陶瓷材料設計的無顆粒導電金墨水 RAD16-0002。該墨水基於金屬有機分解（MOD）化學技術，可透過噴塗或噴墨方式沈積，並能承受高達 700°C 的高溫處理。產品主要面向積層製造與半導體封裝等高可靠度應用市場。",
+      "why_it_matters": "為航天高溫環境下的電子陶瓷組件提供直接列印金屬導電線路的材料解決方案。",
+      "tags": [
+        "導電墨水",
+        "航天工程",
+        "先進材料",
+        "金屬列印"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/electroninks-launches-spray-coatable-gold-ink-for-aerospace-ceramics-290239/"
+        }
+      ]
+    },
+    {
+      "title": "Lynxel 籌備推出膜式桌面光固化系統，主打高黏度樹脂與全彩列印",
+      "category": "硬件",
+      "summary": "新創公司 Lynxel 計劃推出採用移動膜傳遞材料的桌面級樹脂 3D 列印系統。創辦人表示此架構能有效處理高黏度的工程級樹脂配方，並規劃推出單色與全彩色版本。兩款機型的早鳥參考售價分別約為 1,000 美元及 1,300 美元，主打高性價比專業應用市場。",
+      "why_it_matters": "膜式送料技術若成功下放至消費級價格帶，將拓展桌面機處理高性能工程材料與全彩樹脂的能力。",
+      "tags": [
+        "光固化",
+        "工程樹脂",
+        "全彩列印",
+        "桌面3D列印"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/interview-lynxel-targets-engineering-resins-and-full-colour-printing-with-membrane-based-desktop-system-290164/"
+        }
+      ]
+    },
+    {
+      "title": "密蘇里科技大學完成 DARPA 水下混凝土 3D 列印專案",
+      "category": "科研",
+      "summary": "密蘇里科技大學（Missouri S&T）的研究團隊完成一項水下混凝土 3D 列印的合作研究。該計畫獲美國國防高等研究計劃署（DARPA）支持，重點在於利用水域周邊的沙子、黏土及海水等現地材料進行列印。該技術旨在未來能直接於水下修復與建設港口等海洋基礎設施。",
+      "why_it_matters": "實現就地取材與水下直接建構，將顯著提升海洋及軍事港灣設施的快速應急修復能力。",
+      "tags": [
+        "混凝土列印",
+        "水下建築",
+        "DARPA",
+        "基礎建設"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/"
+        }
+      ]
+    },
+    {
+      "title": "Math Magic 推出 Hi3D AI V3.0 Flash，18 秒極速生成列印模型",
+      "category": "軟件",
+      "summary": "Math Magic 推出新一代生成式 AI 模型 Hi3D AI V3.0 Flash，專為桌面 3D 列印及快速原型設計而設。新版本平均可在 18 秒內生成完整的 3D 幾何結構，單個模型運算成本低至 0.003 美元。該工具大幅降低了創作者從概念草圖轉為可列印立體模型的時間與運算成本。",
+      "why_it_matters": "顯著縮減 3D 建模初期的設計門檻與計算花費，有助加速創作者與教育用戶的建模工作流。",
+      "tags": [
+        "生成式AI",
+        "3D建模",
+        "切片準備",
+        "開源工具"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338346/hi3d-ai-v3-0-flash-new-benchmark-for-speed-affordability-in-3d-generation/"
+        }
+      ]
+    },
+    {
+      "title": "SUNLU 聯手 INSLOGIC 推出 FilaDC i10 十卷裝常溫無熱耗材防潮箱",
+      "category": "硬件",
+      "summary": "SUNLU 與 INSLOGIC 合作研發推出可容納十卷耗材的 FilaDC i10 耗材除濕箱。與傳統依賴加熱烘乾的設備不同，i10 採用密封箱內空氣循環系統，透過分子篩乾燥劑在室溫下直接吸附水分。該設計能避免耗材長期受熱降解，同時維持大容量線材隨時可印的乾燥狀態。",
+      "why_it_matters": "為農場與多機用戶提供大容量、低能耗且不傷線材特性的常溫耗材乾燥儲存方案。",
+      "tags": [
+        "耗材防潮",
+        "周邊硬件",
+        "SUNLU",
+        "FDM"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/review-sunlu-and-inslogic-filadc-i10-keeps-ten-spools-print-ready-without-heat-290204/"
+        }
+      ]
+    },
+    {
+      "title": "美國 OTUS 計劃利用 Bambu Lab 桌面列印機製造追風無人機",
+      "category": "應用",
+      "summary": "美國工程師與氣象學者組成的 OTUS 計畫團隊，正利用無人機主動飛入龍捲風內部收集大氣數據。該機型超過 50% 的零組件是使用 Bambu Lab 桌面級 3D 列印機製造。積層製造的高成形彈性使團隊能在極端環境測試後，快速迭代氣動設計並在短時間內完成維修與零件替換。",
+      "why_it_matters": "證明消費級桌面 3D 列印設備具備足夠的可靠度與材料表現，能支援科研級極端環境硬體快速迭代。",
+      "tags": [
+        "Bambu Lab",
+        "桌面列印",
+        "無人機",
+        "科研應用"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338450/inside-the-3d-printed-drones-built-to-fly-into-tornadoes/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 22
+}
