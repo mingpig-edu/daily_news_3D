@@ -1,0 +1,185 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:59:29.237Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報 (2026-12-13)",
+  "summary": "今日情報重點關注金屬 3D 列印品質檢測與生物列印平台的商業動向。Nexus Additive 完成 460 萬美元種子輪融資，專注於利用 AI 即時監控金屬列印缺陷以降低後處理檢驗成本；Linton Lifesciences 收購經典的 3D-Bioplotter 生物製造平台。此外，美國科研團隊展示了就地取材的水下混凝土 3D 列印技術，航天用導電金墨水及新型十盤裝常溫耗材防潮箱亦展現出材料與硬件應用的新進展。",
+  "items": [
+    {
+      "title": "Nexus Additive 完成 460 萬美元種子輪融資，以 AI 改善金屬 3D 列印缺陷檢測",
+      "category": "軟件",
+      "summary": "英國軟件開發商 Nexus Additive（NexusAM）成功籌集 460 萬美元種子輪融資，用於推動其金屬增材製造 AI 品保平台的商業化。該系統能在零件列印過程中即時分析感測器數據，於缺陷形成時發出警示。此技術主要針對金屬雷射粉末床熔融（PBF）製程，旨在減少 CT 掃描等昂貴後處理檢驗帶來的人力與成本負擔。",
+      "why_it_matters": "即時 AI 缺陷檢測能大幅降低航空與工業製造在金屬列印檢驗及品質管控上的極高成本。",
+      "tags": [
+        "NexusAM",
+        "金屬3D列印",
+        "AI品保",
+        "種子輪融資",
+        "LPBF"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/nexus-additive-raises-4-6m-for-ai-defect-detection-in-metal-3d-printing-290284/"
+        }
+      ]
+    },
+    {
+      "title": "Linton Lifesciences 收購 EnvisionTEC 旗下 3D-Bioplotter 生物製造平台",
+      "category": "產業",
+      "summary": "波士頓生物製造公司 Linton Lifesciences 宣佈已向 EnvisionTEC 收購其 3D-Bioplotter 平台。此交易涵蓋該平台的所有業務、知識產權（IP）、技術、設備、營運及現有客戶群的支援責任。3D-Bioplotter 於 2000 年推出，為極具代表性的擠出式生物列印設備，廣泛應用於陶瓷等多種材料的醫療植入物製造。",
+      "why_it_matters": "代表性生物列印平台轉手專注領域的生物製造公司，有助推動醫療植入物增材製造技術的持續發展與技術轉移。",
+      "tags": [
+        "Linton Lifesciences",
+        "EnvisionTEC",
+        "3D-Bioplotter",
+        "生物列印",
+        "併購"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338404/3d-printing-news-briefs-12-12-2026/"
+        }
+      ]
+    },
+    {
+      "title": "密蘇里科技大學展示利用海水與本地泥沙的水下混凝土 3D 列印技術",
+      "category": "科研",
+      "summary": "密蘇里科技大學（Missouri S&T）研究團隊完成了一項水下混凝土 3D 列印技術合作項目。該研究旨在支援美國國防高等研究計劃署（DARPA）的目標，開發能主要就地取材、利用周邊水域中的沙、黏土及海水進行港口基礎設施修復與建造的列印工藝。此突破有助克服在水下環境難以施加傳統建築工法的瓶頸。",
+      "why_it_matters": "就地取材的水下 3D 列印工法能顯著提升海事港口維修及前線工程應急建造的部署效率。",
+      "tags": [
+        "密蘇里科技大學",
+        "DARPA",
+        "水下3D列印",
+        "混凝土列印",
+        "海事工程"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/"
+        }
+      ]
+    },
+    {
+      "title": "Electroninks 推出航天陶瓷專用可噴塗導電金墨水 RAD16-0002",
+      "category": "材料",
+      "summary": "專注於增材製造與半導體封裝的金屬複合物墨水製造商 Electroninks 推出型號為 RAD16-0002 的無顆粒導電金墨水。該墨水基於金屬有機分解（MOD）化學技術，可噴塗於航天級氧化鋁等陶瓷基材上，亦支援噴墨沉積工藝。此材料最高可承受高達 700°C 的製程處理溫度。",
+      "why_it_matters": "耐高溫導電墨水能進一步拓展噴墨與噴塗增材技術在先進航天電子及陶瓷封裝上的應用範圍。",
+      "tags": [
+        "Electroninks",
+        "導電墨水",
+        "航天陶瓷",
+        "增材製造",
+        "金屬墨水"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/electroninks-launches-spray-coatable-gold-ink-for-aerospace-ceramics-290239/"
+        }
+      ]
+    },
+    {
+      "title": "SUNLU 聯手 INSLOGIC 推出 FilaDC i10 十盤裝分子篩常溫除濕箱",
+      "category": "硬件",
+      "summary": "SUNLU 與 INSLOGIC 合作開發了名為 FilaDC i10 的十盤裝線材防潮除濕箱。與傳統採用加熱烘乾的線材乾燥盒不同，i10 採用密閉箱體內的空氣循環設計，透過分子篩乾燥劑在常溫下吸附水分。該設計能讓多達十卷耗材長期維持在隨時可列印的低濕度狀態。",
+      "why_it_matters": "以常溫分子篩吸濕取代傳統加熱乾燥，為多卷線材使用者提供了更低功耗且避免耗材老化的保存方案。",
+      "tags": [
+        "SUNLU",
+        "INSLOGIC",
+        "耗材防潮",
+        "FilaDC i10",
+        "FDM耗材"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/review-sunlu-and-inslogic-filadc-i10-keeps-ten-spools-print-ready-without-heat-290204/"
+        }
+      ]
+    },
+    {
+      "title": "液壓系統商 Domin 投資 1,620 萬美元建美國增材製造基地以推動部件輕量化",
+      "category": "產業",
+      "summary": "液壓技術革新企業 Domin 計劃投資 1,620 萬美元在美國建立增材製造基地，並預計創造超過 200 個高薪職位。該公司主要透過 3D 列印將液壓運動控制系統的閥門驅動部件進行大幅輕量化。這項技術已在電動車（EV）及無人機（UAV）領域獲得龐大需求，用以抵消電池與載荷帶來的重量負擔。",
+      "why_it_matters": "金屬增材製造正在關鍵液壓元件領域大規模轉向商業生產，推動高負載載具的輕量化升級。",
+      "tags": [
+        "Domin",
+        "金屬增材製造",
+        "液壓系統",
+        "輕量化",
+        "美國投資"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338505/hydraulics-disruptor-domin-plans-to-create-over-200-high-paying-jobs-with-16-2m-us-am-site/"
+        }
+      ]
+    },
+    {
+      "title": "澳洲政府撥款 1,000 萬美元資助 NIOA 推動國防軍火 3D 列印能力",
+      "category": "應用",
+      "summary": "澳洲昆士蘭州政府向軍火製造商 NIOA 提供了 1,000 萬美元（1,500 萬澳元）的補助款。NIOA 生產 155 毫米砲彈，並持有 Australian Missile Corporation，致力於建立澳洲主權導向飛彈能力。這筆資金將用於加速推進包含 3D 列印在內的先進製造技術在軍火與國防產線的應用。",
+      "why_it_matters": "政府資金大力挹注國防增材製造，反映出各國正積極藉助 3D 列印技術提升軍工彈藥的主權生產韌性。",
+      "tags": [
+        "NIOA",
+        "國防製造",
+        "軍工應用",
+        "澳洲政府",
+        "彈藥製造"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338092/australia-boosts-3d-printing-for-munitions-with-10-million-grant/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 12
+}
