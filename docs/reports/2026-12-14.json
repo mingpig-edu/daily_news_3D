@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:44:34.890Z",
+  "model": null,
+  "models": {
+    "editorial": null
+  },
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2026-12-14",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（fetch failed）。",
+  "items": [
+    {
+      "title": "Haddy 3D prints furniture for St. Petersburg College’s new Industry 4.0 lab",
+      "category": "材料",
+      "summary": "Haddy, a St. Petersburg company that makes 3D printed furniture, is producing custom pieces for St. Petersburg College‘s (SPC) new Industry 4.0 lab at its Midtown Center. The lab opens in January. The order includes a 3D printed feature for the reception desk, plus lobby seating ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/haddy-3d-prints-furniture-for-st-petersburg-colleges-new-industry-4-0-lab-290247/"
+        }
+      ]
+    },
+    {
+      "title": "Tripo AI’s H3.5 model turns single images into slicer-ready 3D printable meshes",
+      "category": "軟件／開源",
+      "summary": "San Francisco company Tripo AI has launched H3.5, an image-to-3D foundation model that the company says produces watertight, manifold meshes that can go straight into 3D printer slicers. It aims to remove the hole-patching, surface repair and manual smoothing that AI-generated mo",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/tripo-ais-h3-5-model-turns-single-images-into-slicer-ready-3d-printable-meshes-290243/"
+        }
+      ]
+    },
+    {
+      "title": "3D MicroPrint’s Avi Cohen on the Untapped Potential of Metal Micro 3D Printing",
+      "category": "應用／科研",
+      "summary": "Back in 2021, we interviewed 3D MicroPrint about their micro-printing focus on 316L and 17-4PH steel. Now that industry veteran Avi Cohen has joined 3D MicroPrint , we thought it was a good moment to catch up with the firm. In luxury goods, and especially in medical devices, micr",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Resin"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338480/3d-microprints-avi-cohen-on-the-untapped-potential-of-metal-micro-3d-printing/"
+        }
+      ]
+    },
+    {
+      "title": "Elastic Interface Updates N3X Line with 3D Printed Seat Pads for Rides Over Eight Hours",
+      "category": "材料",
+      "summary": "Elastic Interface has added two seat pads, the VEGA N3X and the ZENITH N3X, to its N3X line of 3D printed cycling chamois. Designed and developed in Italy, the models are updated versions of the GAMMA N3X and SIRIO N3X platforms, and the company rates them for rides lasting more ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/elastic-interface-updates-n3x-line-with-3d-printed-seat-pads-for-rides-over-eight-hours-290278/"
+        }
+      ]
+    },
+    {
+      "title": "$1.5M Project Aims to Produce Australian Tungsten Powder for 3D Printing",
+      "category": "應用／科研",
+      "summary": "Tasmania Mines, the Commonwealth Scientific and Industrial Research Organisation (CSIRO), and the Additive Manufacturing Cooperative Research Centre (AMCRC) have started a two-year, $1.5 million project to produce tungsten metal powder in Australia. Advanced manufacturing, energy",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/1-5m-project-aims-to-produce-australian-tungsten-powder-for-3d-printing-290337/"
+        }
+      ]
+    },
+    {
+      "title": "Hackaday Links: December 13, 2026",
+      "category": "材料",
+      "summary": "Good news for fans of being covertly recorded everywhere they go, rumors suggest that Motorola will be introducing a pair of earbuds with forward-looking cameras, potentially to be unveiled officially at CES 2027 in January. Leaked images show a pair of earbuds that have a strong",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Resin"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/13/hackaday-links-december-13-2026/"
+        }
+      ]
+    },
+    {
+      "title": "3D Printing for a Holly Jolly Christmas",
+      "category": "材料",
+      "summary": "It certainly doesn’t look or feel like Christmas outside yet, at least in my home state of Ohio. But I’m still feeling very festive! So here I am, once again , to tell you about some of my favorite free holiday 3D printed models . New this year: models from MakerWorld for all of ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Bambu Lab",
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338607/3d-printing-for-a-holly-jolly-christmas/"
+        }
+      ]
+    },
+    {
+      "title": "3D Printing News Briefs, December 12, 2026: Acquisition, Credit Guarantee, Ghost Guns, & More",
+      "category": "材料",
+      "summary": "We’ve got a variety of news for you in this weekend’s 3D Printing News Briefs, from business and aerospace to lenses and ghost guns. Read on for all the details! Linton Lifesciences Acquires 3D-Bioplotter from EnvisionTEC Boston-based biofabrication company Linton Lifesciences an",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338404/3d-printing-news-briefs-12-12-2026/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 14
+}
