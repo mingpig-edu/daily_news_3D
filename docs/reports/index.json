@@ -4,10 +4,10 @@
     {
       "date": "2026-12-16",
       "file": "2026-12-16.json",
-      "generated_at": "2026-12-15T16:48:38.326Z",
+      "generated_at": "2026-12-16T10:12:06.361Z",
       "items": 8,
-      "model": "gemini-3.8-flash",
-      "mode": "rss-plus-gemini"
+      "model": null,
+      "mode": "basic-rss"
     },
     {
       "date": "2026-12-14",

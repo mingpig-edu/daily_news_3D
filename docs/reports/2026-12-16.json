@@ -1,141 +1,104 @@
 {
   "schema_version": 2,
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T16:48:38.326Z",
-  "model": "gemini-3.8-flash",
+  "generated_at": "2026-12-16T10:12:06.361Z",
+  "model": null,
   "models": {
-    "editorial": "gemini-3.8-flash"
+    "editorial": null
   },
-  "generation_mode": "rss-plus-gemini",
-  "title": "3D 列印每日情報 (2026-12-16)",
-  "summary": "今日重點涵蓋多個前沿科研與工業動向：加州大學爾灣分校發布低成本開源機械手 CRAFT；先進製造廠 ADDMAN 大規模訂購 21 台 EOS 金屬列印機；阿貢國家實驗室為西屋電氣模擬 3D 列印核燃料；以及陶瓷黏合劑噴射、生物列印臨床聯盟及金屬開裂預測模型等重要學術突破。",
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2026-12-16",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（fetch failed）。",
   "items": [
     {
-      "title": "加州大學爾灣分校開源 CRAFT 仿生手 採用 PLA 與 TPU 複合軟關節",
-      "category": "開源",
-      "summary": "加州大學爾灣分校與伊利諾大學厄巴納-香檳分校研究人員聯合推出開源機械手 CRAFT，整體製造成本約 600 美元。該五指機械手全件均可 3D 列印，結構上結合了剛性 PLA 指段與柔軟的 TPU 關節。這項軟硬複合設計使其具備出色的順應性，能輕柔夾取雞蛋或覆盆子等脆弱物體而不會壓碎。",
-      "why_it_matters": "為低成本機器人研發提供了高順應性且完全開源的 3D 列印末端夾爪方案。",
-      "tags": [
-        "開源",
-        "機器人",
-        "TPU",
-        "PLA",
-        "仿生手"
-      ],
-      "sources": [
-        {
-          "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/uc-irvines-open-source-craft-hand-uses-soft-3d-printed-joints-to-handle-eggs-and-raspberries-290270/"
-        }
-      ]
-    },
-    {
-      "title": "ADDMAN 訂購 21 台 EOS 金屬 3D 列印機 擴張航天與國防產能",
-      "category": "產業",
-      "summary": "先進製造企業 ADDMAN 宣佈將於 2027 年引入 21 台來自 EOS 的金屬積層製造設備。採購清單包含 20 台 EOS M 400-4 系統以及 1 台大尺寸 AMCM M 4K 列印機。該公司表示，本次大規模擴產將使其金屬 3D 列印機隊規模躋身全球工業界前列，主要面向航空航天與國防製造需求。",
-      "why_it_matters": "反映出航空航天與國防領域對多雷射大尺寸金屬 3D 列印的批量生產需求持續強勁。",
-      "tags": [
-        "EOS",
-        "ADDMAN",
-        "金屬列印",
-        "航空航天",
-        "產業動態"
-      ],
-      "sources": [
-        {
-          "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/addman-orders-21-eos-metal-3d-printers-for-aerospace-and-defense-290334/"
-        }
-      ]
-    },
-    {
-      "title": "阿貢國家實驗室將為西屋電氣電腦模擬 3D 列印金屬核燃料",
-      "category": "科研",
-      "summary": "美國阿貢國家實驗室將運用進階電腦模型，評估並優化西屋電氣計劃透過積層製造生產的金屬核燃料設計。此項目獲美國能源部 ARPA-E 支持，旨在讓研發團隊在進行高成本實體試驗前預先篩選最佳方案。西屋電氣期望藉助 3D 列印簡化核燃料組件製造程序並提升其運作效能。",
-      "why_it_matters": "電腦模擬與 3D 列印結合可大幅縮短極端能源環境下關鍵核燃料部件的研發週期。",
-      "tags": [
-        "核能",
-        "阿貢實驗室",
-        "西屋電氣",
-        "電腦模擬",
-        "金屬列印"
-      ],
-      "sources": [
-        {
-          "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/argonne-to-model-westinghouses-3d-printed-nuclear-fuel-for-arpa-e-290346/"
-        }
-      ]
-    },
-    {
-      "title": "中佛羅里達大學獲 45 萬美元 NSF 資助 研發陶瓷列印鹽基黏合劑",
+      "title": "Self Healing 4D Printing Materials Research at EPFL",
       "category": "材料",
-      "summary": "中佛羅里達大學（UCF）研究團隊獲得美國國家科學基金會（NSF）45 萬美元研究資助，探討使用普通鹽溶液取代現行有機黏合劑的可行性。該研究針對陶瓷黏合劑噴射（Binder Jetting）3D 列印工藝，由航空航天工程與材料科學專家共同主導。新方案有望解決傳統有機黏合劑脫脂時帶來的污染與收縮缺陷問題。",
-      "why_it_matters": "無機鹽基黏合劑有望顯著簡化陶瓷 3D 列印的後處理脫脂工序並降低材料成本。",
+      "summary": "Researchers at Switzerland’s École Polytechnique Fédérale de Lausanne (EPFL) have looked into 4D printing materials . A team has created reconfigurable self-healing materials using an inexpensive, commercial MONO3-MZ4 DLP printer from MonoPrinter. Disha Bandyopadhyay , Francesca ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
       "tags": [
-        "陶瓷列印",
-        "Binder Jetting",
-        "黏合劑",
-        "材料創新",
-        "NSF"
+        "Resin",
+        "材料"
       ],
       "sources": [
         {
-          "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/ucf-wins-450000-nsf-grant-to-develop-salt-based-binders-for-ceramic-3d-printing-290381/"
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338764/self-healing-4d-printing-materials-research-at-epfl/"
         }
       ]
     },
     {
-      "title": "賓州州立大學開發破裂預測模型 優化 3D 列印鈦合金驗收標準",
-      "category": "軟件",
-      "summary": "賓夕法尼亞州立大學研究人員在《Additive Manufacturing》發表最新計算模型，能精確預測複雜金屬 3D 列印部件的極限承載力及開裂位置。該模型利用試樣數據評估多孔鈦合金（Ti-6Al-4V）構件的失效風險。此項成果有望推動針對特定零件特性的驗收準則，打破現行工業界一刀切的嚴苛孔隙率限制。",
-      "why_it_matters": "有助於減少過度保守的廢品率，為結構複雜的金屬積層製造件提供更科學的品控依據。",
-      "tags": [
-        "計算模型",
-        "Ti-6Al-4V",
-        "金屬AM",
-        "品質檢驗",
-        "力學分析"
-      ],
+      "title": "Industrial 3D Printing Within Reach: How the HP Multi Jet Fusion 1200 Is Expanding Manufacturing Possibilities",
+      "category": "應用／科研",
+      "summary": "Most manufacturers don’t start thinking about industrial 3D printing because they read a white paper. It usually begins with a specific headache: a legacy part that’s out of production, a fixture that needs redesigning for a new assembly line, or a customer requesting twenty unit",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
       "sources": [
         {
           "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/penn-state-model-uses-coupon-data-to-predict-where-porous-3d-printed-titanium-parts-will-break-290385/"
+          "uri": "https://3dprintingindustry.com/news/industrial-3d-printing-within-reach-how-the-hp-multi-jet-fusion-1200-is-expanding-manufacturing-possibilities-290418/"
         }
       ]
     },
     {
-      "title": "歐洲地平線 6 個生物 3D 列印項目結盟 攻堅人體臨床轉化瓶頸",
-      "category": "應用",
-      "summary": "由歐盟「地平線歐洲」計劃資助的 6 個生物列印研發團隊正式組成生物列印產業群組（Bioprinting Cluster）。項目應用涵蓋角膜、膝關節軟骨與骨骼、承重植入物、肝臟、尿道及結腸等組織器官。各團隊將集中資源，共同克服生物列印組織中細胞長期存活、功能維持以及臨床法規准入等共同技術壁壘。",
-      "why_it_matters": "跨機構整合多個器官列印項目的技術積累，能加速組織工程從實驗室走向臨床應用。",
-      "tags": [
-        "生物列印",
-        "醫療應用",
-        "歐盟",
-        "組織工程",
-        "器官列印"
-      ],
+      "title": "Mosquito Dreams Part 8: What Does it Mean to Be Italian?",
+      "category": "硬件／產業",
+      "summary": "In this series, we’ve traced Thonet chairs , glue , and the Mosquito aircraft to Silicon Valley’s birth and the invention of the M16 . The M16 was called the Hollywood rifle because it was manufactured in Hollywood. Depictions in Vietnam movies and newsreels let the film industry",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
       "sources": [
         {
-          "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/six-horizon-europe-bioprinting-projects-form-cluster-around-shared-hurdles-to-clinical-use-290304/"
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/333161/mosquito-dreams-part-8-what-does-it-mean-to-be-italian/"
         }
       ]
     },
     {
-      "title": "西班牙哥多華大學研發 3D 列印矽膠除濕組件 可於 45°C 低溫再生",
+      "title": "AMS Series Part IV: The Strategy Workshop",
+      "category": "硬件／產業",
+      "summary": "Part IV of a five-part series by AMPOWER , Gold Sponsor of Additive Manufacturing Strategies 2027 Standfirst: Most AM suppliers discuss price when a deal is on the table. By then, the decisive questions have long been answered, or left unanswered. A walk through two days of a str",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338738/ams-series-part-iv-the-strategy-workshop/"
+        }
+      ]
+    },
+    {
+      "title": "3D Printed Chimney Could Improve Passive Cooling for LED Heat Sinks",
+      "category": "應用／科研",
+      "summary": "Researchers at Seoul National University of Science and Technology (SEOULTECH) in South Korea have tested whether a detachable, 3D printed chimney mounted above an LED heat sink can increase passive cooling in existing hardware. Using lab experiments, computer simulation and mach",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-printed-chimney-could-improve-passive-cooling-for-led-heat-sinks-290310/"
+        }
+      ]
+    },
+    {
+      "title": "How Much Thermal History Does a Metal Need to Remember? Ti-6Al-4V Study Proposes a Test",
       "category": "材料",
-      "summary": "西班牙哥多華大學研究人員成功將矽膠塗層複合於 3D 列印聚合物零件表面，製成新型除濕器組件。研究結果刊登於《Applied Thermal Engineering》，指出該組件只需 45°C 的低溫氣流即可完成乾燥脫水再生。團隊詳細測試了塗層工藝對耐用性、主體機械強度及實際吸濕排濕效能的影響。",
-      "why_it_matters": "大幅降低除濕材料再生所需的熱能溫度，為節能溫控與空氣除濕設備提供全新構件設計路徑。",
+      "summary": "In metal additive manufacturing (metal AM), every new layer reheats material laid down before it, so a part’s final microstructure depends on a long, uneven sequence of heating and cooling. Researchers at the National Technical University of Ukraine Igor Sikorsky Kyiv Polytechnic",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
       "tags": [
-        "材料工程",
-        "除濕材料",
-        "聚合物列印",
-        "塗層技術",
-        "熱工程"
+        "材料"
       ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/how-much-thermal-history-does-a-metal-need-to-remember-ti-6al-4v-study-proposes-a-test-290316/"
+        }
+      ]
+    },
+    {
+      "title": "3D Printed Silica Gel Moisture Absorber Regenerates at 45°C",
+      "category": "應用／科研",
+      "summary": "Researchers at the University of Córdoba in Spain have coated 3D printed polymer parts with silica gel to make a dehumidifier component that can be dried with low-temperature air. The study, published in Applied Thermal Engineering, links coating choices to how durable the coatin",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
       "sources": [
         {
           "title": "3D Printing Industry",
@@ -144,21 +107,17 @@
       ]
     },
     {
-      "title": "首爾科技大學研發 3D 列印煙囪結構 提升高功率 LED 被動散熱效能",
-      "category": "應用",
-      "summary": "韓國首爾科技大學研究團隊測試了一種安裝於現有 LED 散熱片上方的可拆卸式 3D 列印「煙囪」組件。團隊結合實驗室測試、電腦數值模擬與機器學習，針對高功率 LED 常用的擠壓輻射狀散熱片（ERHS）進行多種煙囪流道優化。實驗證實該結構可強化自然對流煙囪效應，顯著改善被動冷卻表現。",
-      "why_it_matters": "展示了利用 3D 列印客製化流道組件改善現有電子硬件散熱的低成本實用方案。",
+      "title": "AMS X: Make Way for Services in 2027!",
+      "category": "材料",
+      "summary": "UPCOMING REPORT FROM AM RESEARCH Additive Manufacturing Services Markets 2026–2035 Discover the latest market data, growth forecasts and business opportunities shaping the global AM services industry. Learn more → Maybe it’s just because Additive Manufacturing Research has been s",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
       "tags": [
-        "散熱技術",
-        "LED",
-        "機器學習",
-        "硬件設計",
-        "流體力學"
+        "材料"
       ],
       "sources": [
         {
-          "title": "3D Printing Industry",
-          "uri": "https://3dprintingindustry.com/news/3d-printed-chimney-could-improve-passive-cooling-for-led-heat-sinks-290310/"
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338426/ams-x-make-way-for-services-in-2027/"
         }
       ]
     }
@@ -200,5 +159,5 @@
       "error": null
     }
   ],
-  "candidate_count": 20
+  "candidate_count": 21
 }
