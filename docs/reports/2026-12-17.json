@@ -1,0 +1,200 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T03:14:47.116Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報 (2026-12-17)",
+  "summary": "今日焦點包括 Snapmaker 自動換頭 3D 列印機 U1 全球出貨量突破 20 萬部、EPFL 成功研發低成本 4D 列印自我修復材料，以及加州大學爾灣分校開源約 600 美元的柔性機械手 CRAFT。此外，金屬 3D 列印大單與高溫材料於科研領域的實用進展亦備受關注。",
+  "items": [
+    {
+      "title": "Snapmaker U1 出貨量破 20 萬部，創換刀頭 3D 列印機新紀錄",
+      "category": "硬件",
+      "summary": "深圳廠商 Snapmaker 宣佈其 U1 3D 列印機全球出貨量已正式突破 20 萬部，成為該品牌旗下最暢銷的產品。這項成績亦標誌著工具頭切換（Toolchanger）架構機型在消費市場達到的重要里程碑，官方同時舉辦社群慶祝活動。",
+      "why_it_matters": "證明了多工具頭切換技術已成功從極客開源社群走向大規模量產與普及市場。",
+      "tags": [
+        "Snapmaker",
+        "Toolchanger",
+        "硬件里程碑",
+        "3D列印機"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/snapmaker-u1-passes-200000-units-shipped-a-first-for-a-toolchanger-3d-printer-290274/"
+        }
+      ]
+    },
+    {
+      "title": "瑞士洛桑聯邦理工學院研發 4D 列印自我修復光敏樹脂",
+      "category": "科研",
+      "summary": "瑞士洛桑聯邦理工學院（EPFL）團隊研發出一種新型可重構且具自我修復功能的 4D 列印材料。研究人員以聚丙烯酸丁酯（PBA）為基礎合成了玻璃態聚合物（vitrimer）光敏樹脂，並使用市售平價 MonoPrinter MONO3-MZ4 DLP 機型完成 405nm 波長的厚層固化實驗。",
+      "why_it_matters": "展示了利用低成本商用 DLP 設備製作先進 4D 列印及自癒合智能材料的可行性。",
+      "tags": [
+        "EPFL",
+        "4D列印",
+        "自我修復材料",
+        "科研",
+        "DLP"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338764/self-healing-4d-printing-materials-research-at-epfl/"
+        }
+      ]
+    },
+    {
+      "title": "加州大學爾灣分校開源低成本 CRAFT 柔性機械手",
+      "category": "開源",
+      "summary": "加州大學爾灣分校與伊利諾大學厄巴納-香檳分校團隊聯合發布名為 CRAFT 的開源五指機械手。該項目製作成本僅約 600 美元，結合了剛性 PLA 指段與柔性 TPU 關節，具備極佳緩衝與柔順度，能在不壓碎的情況下抓取樹莓或雞蛋等脆弱物體。",
+      "why_it_matters": "大幅降低了多材料柔性機器人手爪的製作門檻，為開源機器人與研究領域提供低成本方案。",
+      "tags": [
+        "開源硬件",
+        "機器人",
+        "TPU",
+        "PLA",
+        "多材料列印"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/uc-irvines-open-source-craft-hand-uses-soft-3d-printed-joints-to-handle-eggs-and-raspberries-290270/"
+        }
+      ]
+    },
+    {
+      "title": "ADDMAN 訂購 21 部 EOS 金屬 3D 列印設備擴充航天產能",
+      "category": "產業",
+      "summary": "先進製造商 ADDMAN 宣佈將於 2027 年採購 21 套 EOS 金屬增材製造系統，包括 20 部 EOS M 400-4 以及一部大幅面 AMCM M 4K 設備。此項採購將使其金屬 3D 列印機隊規模躋身全球前列，主要面向航空航天與國防製造市場。",
+      "why_it_matters": "凸顯了航空航天與國防工業對規模化金屬 3D 列印零件批次生產的強烈需求。",
+      "tags": [
+        "EOS",
+        "金屬3D列印",
+        "航空航天",
+        "產業動態"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/addman-orders-21-eos-metal-3d-printers-for-aerospace-and-defense-290334/"
+        }
+      ]
+    },
+    {
+      "title": "阿貢國家實驗室將為西屋電氣 3D 列印核燃料進行電腦建模",
+      "category": "科研",
+      "summary": "美國阿貢國家實驗室（ANL）將採用電腦模型評估並優化西屋電氣計劃透過增材製造生產的金屬核燃料設計。該項目由 ARPA-E 支持，旨在於進行昂貴的實體核實驗之前先行篩選方案，簡化製造工藝並改善燃料性能。",
+      "why_it_matters": "3D 列印技術進一步切入要求極高的先進核能核心部件開發領域。",
+      "tags": [
+        "核能",
+        "增材製造",
+        "阿貢實驗室",
+        "西屋電氣",
+        "科研"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/argonne-to-model-westinghouses-3d-printed-nuclear-fuel-for-arpa-e-290346/"
+        }
+      ]
+    },
+    {
+      "title": "美茵茨大學採用 Prusa Pro HT90 列印 PEEK 實驗室用具",
+      "category": "應用",
+      "summary": "德國美茵茨約翰尼斯·古騰堡大學的 Streb 研究團隊引入 Prusa Pro HT90 高溫 3D 列印機，自行列印 PEEK 特種工程塑料材質的化學實驗室用具。此舉成功替代了傳統漫長的採購周期與高昂的機械切削加工成本。",
+      "why_it_matters": "印證了新一代高溫桌面及工作站級 3D 列印機在科研實驗室中即時替代昂貴特種機加工件的實用價值。",
+      "tags": [
+        "Prusa",
+        "PEEK",
+        "高溫3D列印",
+        "實驗室應用",
+        "化學"
+      ],
+      "sources": [
+        {
+          "title": "Prusa Blog",
+          "uri": "https://blog.prusa3d.com/jgu-mainz-cuts-lab-costs-with-the-ht90/"
+        }
+      ]
+    },
+    {
+      "title": "創客利用空氣渦流冷卻技術打造不熔化塑料 3D 列印火箭引擎",
+      "category": "開源",
+      "summary": "創客 Jacopo 提出了一種令塑料 3D 列印火箭發動機在劇烈燃燒中維持數秒以上的創新方案。其設計在燃燒室後方開設氣孔引入空氣渦流，在燃燒室內壁與高溫火焰之間建立由持續補充的外界空氣組成的隔熱氣墊，從而防止塑料壁面熔化。",
+      "why_it_matters": "為低成本業餘航天及極限耐熱結構的氣動熱防護設計提供了極富巧思的創客解決思路。",
+      "tags": [
+        "火箭發動機",
+        "創客項目",
+        "熱防護",
+        "Hackaday"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/"
+        }
+      ]
+    },
+    {
+      "title": "意大利初創公司 The Genesys 構建分佈式 3D 列印備件網絡",
+      "category": "產業",
+      "summary": "米蘭初創公司 The Genesys 推出了一套分佈式製造網絡，允許製造商將備用零件的 3D 列印權限授權給當地工坊甚至個人桌面 3D 列印機生產。該系統結合了區塊鏈與 AI 技術，讓廠商能在不外流原始設計檔案的前提下實現按需就近製造，減少庫存與跨國物流成本。",
+      "why_it_matters": "探索了數位庫存結合知識產權保護的新型去中心化製造與售後備件商業模式。",
+      "tags": [
+        "分佈式製造",
+        "備件網絡",
+        "數位庫存",
+        "商業模式"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338629/italian-startup-wants-to-turn-local-3d-printers-into-a-global-spare-parts-network/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 23
+}
