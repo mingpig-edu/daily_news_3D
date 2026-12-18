@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T02:19:12.142Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報：醫療定制髖關節假體成效顯著，非平面打印與高階金屬航天應用續成焦點",
+  "summary": "今日情報涵蓋醫療植入物臨床進展、新型非平面打印技術、多激光金屬打印交付，以及消費級換刀系統出貨里程碑。研究顯示 3D 打印定制鈦金屬髖關節能顯著改善嚴重骨缺損病人的康復效果；Melt3D 則推動非平面材料擠出實用化以強化工件結構。此外，國防與航天領域對增材製造需求持續攀升，而 Snapmaker U1 換刀打印機出貨量突破 20 萬部，創下市場新紀錄。",
+  "items": [
+    {
+      "title": "研究顯示定制 3D 打印髖關節假體能顯著改善病人術後康復",
+      "category": "醫療",
+      "summary": "一項發表於《Journal of Orthopaedic Surgery and Research》的最新研究回顧了 2015 至 2024 年間 35 名進行髖關節重建手術的病患記錄。其中 17 名植入定制 3D 打印鈦金屬假體的患者，在髖臼嚴重骨缺損情況下，對比使用傳統多組件假體的對照組，表現出更佳的活動能力並有效減輕疼痛。研究結果為複雜骨科重建手術採用個性化增材製造方案提供了臨床數據支持。",
+      "why_it_matters": "實證證明個性化 3D 打印金屬植入物在複雜骨科重建中比傳統組件具備更優越的長期臨床效果。",
+      "tags": [
+        "醫療3D列印",
+        "鈦合金",
+        "植入物",
+        "科研應用"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338940/custom-3d-printed-hip-implants-show-better-patient-outcomes-in-new-study/"
+        }
+      ]
+    },
+    {
+      "title": "捷克 Melt3D 推動非平面 3D 打印技術走向實際應用",
+      "category": "硬件",
+      "summary": "傳統 3D 打印長期受限於平面逐層堆疊，而捷克公司 Melt3D 正致力將非平面材料擠出技術實用化。該技術透過可移動熱床或機械臂沉積噴頭的協同運作，擺脫傳統龍門架系統的限制，直接打印出連續的弧形路徑。這種工藝能顯著提升有機結構及貼合人體工件的表面平滑度與整體結構強度。",
+      "why_it_matters": "突破傳統層疊限制的非平面打印若能成熟落地，將大幅提高擠出工件的力學強度並消除階梯紋。",
+      "tags": [
+        "FDM",
+        "非平面打印",
+        "硬件創新",
+        "機械臂"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338677/melt3d-is-making-nonplanar-3d-printing-probable/"
+        }
+      ]
+    },
+    {
+      "title": "華曙高科向九河航天交付三台十激光大型金屬 3D 打印機",
+      "category": "硬件",
+      "summary": "工業級金屬 3D 打印廠商華曙高科（Farsoon）已向九河先進科技有限公司交付三台 FS812M-U 金屬打印機。該設備採用激光粉末床熔融（LPBF）技術，每台均配備十組激光器並擁有超大成型體積。該批設備將部署於九河專注於商業航天應用的全新增材製造工廠，以應對大尺寸航天零部件的製造需求。",
+      "why_it_matters": "多激光、大尺寸金屬增材設備持續進駐商業航天產業鏈，加速高難度零部件的量產節奏。",
+      "tags": [
+        "LPBF",
+        "金屬3D列印",
+        "工業級",
+        "商業航天"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/farsoon-delivers-three-10-laser-3d-printers-to-jiuhe-290452/"
+        }
+      ]
+    },
+    {
+      "title": "Snapmaker U1 換刀 3D 打印機全球出貨量突破 20 萬部",
+      "category": "硬件",
+      "summary": "深圳廠商 Snapmaker 宣佈旗下 U1 3D 打印機全球累積出貨量已達 20 萬部，成為該品牌歷來最暢銷的產品。該機型最早於 2025 年透過 Kickstarter 募資推出，主打自動換刀（Toolchanger）多工具頭系統。官方指出，這是全球首款出貨量突破 20 萬部大關的換刀型 3D 打印機。",
+      "why_it_matters": "確立了換刀多噴頭架構在消費級市場的可行性與規模化需求，對傳統多色擠出方案帶來競爭壓力。",
+      "tags": [
+        "Snapmaker",
+        "Toolchanger",
+        "FDM",
+        "消費級硬件"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/snapmaker-u1-passes-200000-units-shipped-a-first-for-a-toolchanger-3d-printer-290274/"
+        }
+      ]
+    },
+    {
+      "title": "Hypersonix 獲美軍第二架 3D 打印高超音速飛行器合約",
+      "category": "應用",
+      "summary": "澳洲航天公司 Hypersonix Launch Systems 再次獲得美國國防創新部門（DIU）的後續合約，將負責製造第二架採用 3D 打印機身的 DART AE 高超音速飛行器。該項目隸屬於高超音速與高頻次空中測試能力（HyCAT）計劃。此前，首款機型已於 2026 年 2 月順利完成首次飛行驗證。",
+      "why_it_matters": "展現出金屬 3D 打印在高超音速飛行器極端熱力學環境下的可靠性與國防應用落地進程。",
+      "tags": [
+        "航天國防",
+        "高超音速",
+        "工業製造",
+        "飛行器"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/hypersonix-wins-us-contract-for-second-3d-printed-dart-290461/"
+        }
+      ]
+    },
+    {
+      "title": "烏克蘭團隊研發之 3D 打印無氣輪胎榮獲 Popular Science 大獎",
+      "category": "應用",
+      "summary": "由烏克蘭開發團隊 Print&Live UA 與大尺寸增材製造專家 iSCALE3D 共同研發的 3D 打印無氣輪胎，榮獲 2026 年度《Popular Science》「最佳創新獎」應急服務類別殊榮。該款無氣輪胎專為無人地面車輛（UGV）設計，能在嚴苛和充滿危險的戰地或救災環境中運作而免受爆胎威脅。",
+      "why_it_matters": "驗證了大尺寸增材製造在軍用與應急無人載具關鍵消耗性零部件上的高耐用度與實用價值。",
+      "tags": [
+        "無人載具",
+        "無氣輪胎",
+        "大尺寸打印",
+        "應急裝備"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-printed-airless-tires-win-popular-science-award-290458/"
+        }
+      ]
+    },
+    {
+      "title": "洛桑聯邦理工學院利用平價 DLP 開發出自愈合 4D 打印材料",
+      "category": "科研",
+      "summary": "瑞士洛桑聯邦理工學院（EPFL）研究團隊利用平價商業級 MonoPrinter 405nm DLP 打印機，成功研發出可重構且具自愈合能力的 4D 打印光敏樹脂。團隊調配了聚丙烯酸丁酯（PBA）基的玻璃狀聚合物（Vitrimer）樹脂，採用高達 500 微米的厚層進行固化測試。該成果有助推動智慧材料與形狀記憶聚合物在低成本硬件上的製造可行性。",
+      "why_it_matters": "證明透過化學材料配方改進，一般入門級光固化設備亦能製造具備自愈合特性的尖端智能材料。",
+      "tags": [
+        "科研",
+        "4D打印",
+        "光敏樹脂",
+        "材料科學"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338764/self-healing-4d-printing-materials-research-at-epfl/"
+        }
+      ]
+    },
+    {
+      "title": "鉑力特與 VITVAST 展示 103 克輕量化 3D 打印行星探測車輪",
+      "category": "應用",
+      "summary": "在 2026 年中國航展上，金屬增材製造企業鉑力特（BLT）與香港微至科技（VITVAST）聯合展示了一款僅重 103 克的 3D 打印鈦合金探測車輪。該柔性車輪由 VITVAST 開發，採用可編程結構設計，專為月球與行星表面探測載具打造。其輕量化與結構彈性設計旨在兼顧抗衝擊性並最大限度降低深空探測的有效載荷成本。",
+      "why_it_matters": "金屬 3D 打印在超輕量柔性結構領域展現極致性能，切合深空探測嚴苛的減重需求。",
+      "tags": [
+        "航天應用",
+        "金屬3D列印",
+        "鉑力特",
+        "輕量化"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/blt-and-vitvast-showcase-103-g-3d-printed-rover-wheel-290449/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 23
+}
