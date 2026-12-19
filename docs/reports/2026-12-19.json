@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T02:09:52.814Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報 (2026-12-19)",
+  "summary": "今日情報涵蓋金屬積層製造軟件與硬件創新、全彩桌面打印機進展以及航天與國防前沿應用。Velo3D 推出結合 AI 的金屬打印軟件更新，Flashforge 採用新型壓電噴頭推出全彩打印機，同時 NASA 與多間科研機構在超合金及特殊光學組件製造上取得關鍵進展。",
+  "items": [
+    {
+      "title": "Velo3D 推出 Assure 4.0 引入 AI 鋪粉修正與可打印性預測",
+      "category": "軟件",
+      "summary": "金屬 3D 列印公司 Velo3D 正式推出 Assure 4.0，作為其整合軟件發布的第一部分，後續將涵蓋 Flow 8.0 及 Sapphire 打印機控制軟件。該系統應用人工智能與機器學習技術，可在金屬列印過程中實現鋪粉層即時修正與可打印性預測。相關打印機韌體預計於 2027 年 1 月陸續更新到位。",
+      "why_it_matters": "將 AI 導入金屬積層製造流程能顯著降低廢品率並提升複雜零件打印的良率與一致性。",
+      "tags": [
+        "Velo3D",
+        "金屬3D列印",
+        "AI",
+        "工業軟件"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/velo3d-adds-ai-driven-powder-bed-correction-and-printability-prediction-across-its-metal-am-software-stack-290266/"
+        }
+      ]
+    },
+    {
+      "title": "Flashforge 推出 CJ270 桌面全彩 3D 列印機",
+      "category": "硬件",
+      "summary": "Flashforge 推出新款桌面級全彩 3D 列印機 CJ270，與市場上同類競品不同，該機型搭載了 7 個 Xaar Irix 噴頭進行多色彩噴墨。每個噴頭具備 128 個噴嘴並各自負責單一顏色，主打更長使用壽命與更小巧的體積。此機型標誌著光固化樹脂結合噴墨技術的桌面全彩打印方案正在加速普及。",
+      "why_it_matters": "更耐用且替換成本更低的噴頭架構有助於降低桌面全彩 3D 列印的維護門檻。",
+      "tags": [
+        "Flashforge",
+        "全彩列印",
+        "噴墨",
+        "桌面3D列印"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338953/xaar-inkjet-head-powers-flashforge-cj270-full-color-desktop-3d-printer/"
+        }
+      ]
+    },
+    {
+      "title": "瑞典大學與 Cailabs 開發環形激光送絲金屬 3D 列印技術",
+      "category": "科研",
+      "summary": "University West 與光學公司 Cailabs 展示了一種創新的金屬積層製造裝置，金屬絲材直接從環形激光束的中心穿過送入熔池。在傳統送絲金屬列印中，打印路徑轉向往往會影響熔融沉積的一致性。這項環形同軸設計讓打印頭在改變運動方向時無需旋轉送絲機構，顯著提高複雜形狀沉積的均勻度。",
+      "why_it_matters": "解決了線材金屬積層製造在連續變向時熔池不穩定的工藝難題，有利於提高成型品質。",
+      "tags": [
+        "金屬3D列印",
+        "定向能量沉積",
+        "科研突破",
+        "激光技術"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464/"
+        }
+      ]
+    },
+    {
+      "title": "NASA 與約翰霍普金斯大學啟動五年計劃強化 3D 列印超合金",
+      "category": "科研",
+      "summary": "NASA 蘭利研究中心與約翰霍普金斯大學簽署為期五年的《太空法案協議》，旨在建立用於預測 3D 列印金屬發動機組件失效機制的數位分身（Digital Twin）。該計劃結合蘭利中心的材料物理測試與約翰霍普金斯大學的電腦模擬技術。目標是製造出更堅固、更可靠的高溫超合金火箭與飛機關鍵零件。",
+      "why_it_matters": "數位分身技術有助縮短航天級積層製造金屬件的驗證週期並提升極限環境下的安全性。",
+      "tags": [
+        "NASA",
+        "航天應用",
+        "超合金",
+        "數位分身"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/nasa-and-johns-hopkins-partner-on-five-year-program-to-make-3d-printed-superalloys-tougher-290434/"
+        }
+      ]
+    },
+    {
+      "title": "金屬粉末製造商 6K 母公司擬透過 SPAC 以 5.5 億美元在美上市",
+      "category": "產業",
+      "summary": "金屬 3D 列印粉末製造商 6K Additive 的母公司 6K Inc. 宣布與特殊目的收購公司 D. Boral Acquisition I Corp. 達成合併協議，估值達 5.5 億美元。合併後的公司預計於 2027 年上半年在那斯達克掛牌交易。此項募資主要用於加速其田納西州大型製造工廠的建設，擴展電池材料與金屬粉末產能。",
+      "why_it_matters": "積層製造關鍵材料供應商進入公開資本市場，為先進材料產能擴張提供重要資金後盾。",
+      "tags": [
+        "6K Additive",
+        "金屬粉末",
+        "資本市場",
+        "材料供應鏈"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339059/6k-additives-parent-company-to-go-public-in-550m-nasdaq-deal/"
+        }
+      ]
+    },
+    {
+      "title": "空中巴士旗下基金投資 Verne AM 推動 SLS 射頻透鏡認證",
+      "category": "應用",
+      "summary": "空中巴士發展部（Airbus Développement）宣布支持法國初創企業 Verne Advanced Manufacturing。Verne AM 專注於利用選擇性激光燒結（SLS）技術及高性能聚合物製造用於雷達、衛星通信與無人機系統的龍伯透鏡（Luneburg Lenses）。這筆支援將用於取得航空級射頻透鏡的認證並擴大批量生產規模。",
+      "why_it_matters": "SLS 技術在高頻通訊與雷達硬件領域獲得一線航空巨頭認可，推進了特殊功能件的輕量化生產。",
+      "tags": [
+        "Airbus",
+        "SLS",
+        "通訊雷達",
+        "高性能聚合物"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/startup-verne-am-gains-airbus-backing-to-qualify-sls-printed-luneburg-lenses-290429/"
+        }
+      ]
+    },
+    {
+      "title": "Hypersonix 獲美國國防創新單元合約生產第二架 3D 列印高超音速機",
+      "category": "應用",
+      "summary": "澳洲航天公司 Hypersonix Launch Systems 與美國國防創新單元（DIU）簽署後續合約，將生產第二架採用 3D 列印機身架構的 DART AE 高超音速飛行器。該合約隸屬於 DIU 的 HyCAT 高節奏空載測試項目。此前該機型已於 2026 年初順利完成首次飛行驗證。",
+      "why_it_matters": "驗證了全尺寸 3D 列印金屬機身在高超音速極端氣動加熱環境下的實用價值與量產潛力。",
+      "tags": [
+        "Hypersonix",
+        "國防航天",
+        "高超音速",
+        "金屬列印"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/hypersonix-wins-us-contract-for-second-3d-printed-dart-290461/"
+        }
+      ]
+    },
+    {
+      "title": "臨床研究證實 3D 列印客製化髖關節植入物具更好預後效果",
+      "category": "醫療",
+      "summary": "一項發表於《Journal of Orthopaedic Surgery and Research》的回顧性研究比較了 35 名髖臼嚴重骨缺損患者的重建手術效果。研究中 17 名患者植入了客製化的 3D 列印鈦金屬一體化假體，其餘 18 名則使用傳統組合式植入物。結果顯示客製化 3D 列印植入物在術後疼痛減輕與活動能力恢復方面均展現出顯著優勢。",
+      "why_it_matters": "為 3D 列印客製化鈦金屬植入物在複雜骨科重建手術中的臨床療效提供了長期追蹤數據支持。",
+      "tags": [
+        "醫療健康",
+        "鈦合金",
+        "骨科植入物",
+        "客製化醫療"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338940/custom-3d-printed-hip-implants-show-better-patient-outcomes-in-new-study/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 21
+}
