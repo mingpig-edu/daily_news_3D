@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T01:55:39.811Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報：桌面全彩光固化新機登場，金屬增材製造在航天與工業領域迎關鍵突破",
+  "summary": "今日焦點集中於金屬增材製造的重大進展與桌面設備新格局：Velo3D 釋出搭載 AI 鋪粉修正的 Assure 4.0；Flashforge 推出配備 Xaar 噴頭的 CJ270 桌面全彩光固化列印機；6K Additive 母公司簽約擬登陸納斯達克；同時 NASA 與歐洲空巴分別在超合金數位分身與 SLS 射頻透鏡認證方面推進工業落地。",
+  "items": [
+    {
+      "title": "Velo3D 推出 Assure 4.0 引入 AI 鋪粉床校正與可印性預測",
+      "category": "軟件",
+      "summary": "金屬 3D 列印大廠 Velo3D 正式推出 Assure 4.0 品質監控軟件，該版本是其涵蓋 Flow 8.0 與 Sapphire 印表機韌體更新的最新軟件套件首部曲。新系統應用人工智能與機器學習演算法，能即時修正鋪粉床缺陷並在成型前預測零件的可印性。配套的 Flow 8.0 預計於 2026 年底推出，而機台控制軟件更新將於 2027 年 1 月登場。",
+      "why_it_matters": "利用 AI 即時監控並校正金屬成形過程中的鋪粉缺陷，有助大幅提升高價值複雜金屬構件的良率並減少廢料。",
+      "tags": [
+        "Velo3D",
+        "金屬3D列印",
+        "AI",
+        "品質控制",
+        "切片軟件"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/velo3d-adds-ai-driven-powder-bed-correction-and-printability-prediction-across-its-metal-am-software-stack-290266/"
+        }
+      ]
+    },
+    {
+      "title": "Flashforge 推出 CJ270 桌面全彩 3D 列印機",
+      "category": "硬件",
+      "summary": "Flashforge 正式發布全新桌面級全彩 3D 列印機 CJ270，採用光固化樹脂結合噴墨技術。機台搭載 7 枚 Xaar Irix 噴墨噴頭，各色彩配置獨立噴頭且各具備 128 個噴嘴。相較於同類競品所使用的 Epson 噴頭，Xaar 噴頭體積更為小巧耐用，且更換成本降低至約四分之一。",
+      "why_it_matters": "有效壓低了全彩光敏樹脂列印機的噴頭維護成本與耗材開銷，加速桌面全彩增材製造走入工作室與專業原型應用。",
+      "tags": [
+        "Flashforge",
+        "全彩3D列印",
+        "光固化",
+        "Xaar",
+        "桌面級"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338953/xaar-inkjet-head-powers-flashforge-cj270-full-color-desktop-3d-printer/"
+        }
+      ]
+    },
+    {
+      "title": "6K Additive 母公司簽署 5.5 億美元 SPAC 合併協議擬赴美上市",
+      "category": "產業",
+      "summary": "金屬 3D 列印粉末製造商 6K Additive 的母公司 6K Inc. 宣布與特殊目的收購公司 D. Boral Acquisition I Corp. 達成併購協議，交易前估值為 5.5 億美元。合併後的公司預計於 2027 年上半年在美國納斯達克掛牌交易。融資資金將重點用於完成其位於田納西州傑克遜的大型製造工廠，供應關鍵電池材料與高品質增材製造金屬粉末。",
+      "why_it_matters": "大規模資本挹注將促進可持續增材製造金屬粉末的產能擴張，並加速先進材料供應鏈的本土化佈局。",
+      "tags": [
+        "6K Additive",
+        "SPAC",
+        "IPO",
+        "金屬粉末",
+        "材料供應鏈"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339059/6k-additives-parent-company-to-go-public-in-550m-nasdaq-deal/"
+        }
+      ]
+    },
+    {
+      "title": "瑞典團隊研發同軸環形雷射送絲金屬 3D 列印技術",
+      "category": "科研",
+      "summary": "瑞典西大學（University West）與 Cailabs 成功展示了一種新型金屬定向能量沉積（DED）技術，透過將金屬焊絲直接穿過環形雷射光束中心進行送絲。以往線材雷射列印在轉向沉積時常因送絲機構角度而影響熔池均勻性，該系統使噴頭在連續變向沉積時毋須旋轉送絲裝置。這項創新確保了全路徑沉積條件的一致性，大幅提升構件成型品質與可重複性。",
+      "why_it_matters": "解決了金屬線材增材製造中因變向運動導致的熔深與熔寬不均痛點，有利於大型複雜金屬件的精密成型。",
+      "tags": [
+        "金屬3D列印",
+        "DED",
+        "雷射技術",
+        "科研突破",
+        "線材送絲"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464/"
+        }
+      ]
+    },
+    {
+      "title": "NASA 攜手約翰霍普金斯大學建立 3D 列印超合金數位分身",
+      "category": "科研",
+      "summary": "NASA 蘭利研究中心與約翰霍普金斯大學簽署為期五年的《太空法案協議》，共同開發用於預測 3D 列印金屬發動機零件失效位置與模式的數位分身。該計劃將蘭利中心在維珍尼亞州的實體材料力學測試數據，與約翰霍普金斯大學的高階電腦模擬建模深度整合。研究目標是大幅強化火箭及航天飛機發動機在高應力極端環境下的結構韌度與使用壽命。",
+      "why_it_matters": "結合實體實驗與數位分身建模，能大幅縮短航天關鍵增材零組件的適航認證與高溫疲勞測試週期。",
+      "tags": [
+        "NASA",
+        "金屬3D列印",
+        "航天工程",
+        "超合金",
+        "數位分身"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/nasa-and-johns-hopkins-partner-on-five-year-program-to-make-3d-printed-superalloys-tougher-290434/"
+        }
+      ]
+    },
+    {
+      "title": "空中巴士支持初創 Verne AM 推動 SLS 射頻透鏡認證",
+      "category": "產業",
+      "summary": "空中巴士旗下創新機構 Airbus Développement 宣布注資支援法國增材製造初創 Verne AM。該公司專注利用選擇性雷射燒結（SLS）技術搭配高性能工程聚合物，生產用於雷達、衛星通訊及無人機系統的龍伯透鏡（Luneburg lens）。Verne AM 將借助這筆資金推進其射頻透鏡產品的航天級資格認證，並同步擴增生產產能。",
+      "why_it_matters": "代表 SLS 高性能聚合物增材製造在高難度射頻天線與通訊元件領域邁向商業化驗證與量產應用。",
+      "tags": [
+        "Airbus",
+        "Verne AM",
+        "SLS",
+        "工程塑料",
+        "衛星通訊"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/startup-verne-am-gains-airbus-backing-to-qualify-sls-printed-luneburg-lenses-290429/"
+        }
+      ]
+    },
+    {
+      "title": "SnowX 桌面金屬列印機眾籌破千萬美元　日本出台出口新法規",
+      "category": "產業",
+      "summary": "亞洲金屬 3D 列印市場呈現兩極化高速發展：中國 SnowX 推出的 SnowPod 桌面雷射選區粉末熔融（LPBF）金屬印表機在 Kickstarter 募資突破 1,000 萬美元大關；與此同時，澳洲 Hypersonix 再度贏得美國五角大樓極音速飛行器 3D 列印合約。鑑於設備擴散風險，日本政府近期亦針對特定高規格 3D 列印機台祭出全新出口管制措施。",
+      "why_it_matters": "桌面金屬列印展現強烈市場普及需求，促使國際間對先進金屬成型設備的監管與出口審查加速收緊。",
+      "tags": [
+        "SnowX",
+        "LPBF",
+        "金屬3D列印",
+        "眾籌",
+        "出口管制"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339029/ampulse-asia-metal-3d-printing-finds-new-frontiers/"
+        }
+      ]
+    },
+    {
+      "title": "Mario Cucinella Architects 發表 NeVA 本地骨材 3D 列印住宅系統",
+      "category": "應用",
+      "summary": "國際建築事務所 Mario Cucinella Architects 於葡萄牙波圖完成名為 NeVA 的 3D 列印住宅模組，並正式將該系統推向市場。該模組建築面積為 50 平方米，現場純列印耗時僅 25 小時。建築使用的混凝土原料主要摻入當地開採的天然礦物骨材，在縮減長途運輸碳足跡的同時，實現了兼具地域特色的幾何結構。",
+      "why_it_matters": "驗證了就地取材配製混凝土進行快速建造的可行性，為低碳循環建築與模組化住房提供了成熟的工程範例。",
+      "tags": [
+        "建築3D列印",
+        "混凝土",
+        "綠色建築",
+        "低碳",
+        "模組化建築"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/mario-cucinella-architects-launches-market-ready-3d-printed-housing-system-built-from-local-aggregates-290444/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 22
+}
