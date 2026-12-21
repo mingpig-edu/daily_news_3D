@@ -1,0 +1,203 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T02:04:13.144Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報 (2026-12-21)",
+  "summary": "今日重點聚焦於全彩桌面 3D 列印新設備發佈、金屬積層製造在軟體 AI 化與送絲雷射技術上的突破，以及航天與國防領域的科研與資本動向。",
+  "items": [
+    {
+      "title": "Flashforge 推出 CJ270 桌面全彩 3D 列印機，搭載 Xaar 噴墨噴頭",
+      "category": "硬件",
+      "summary": "Flashforge 發佈新一代桌面全彩 3D 列印機 CJ270，採用光固化樹脂結合噴墨技術。該機型配備 7 個 Xaar Irix 噴頭，每個顏色獨立對應一個噴頭。相較於常見的愛普生噴頭，Xaar 噴頭設計更緊湊且更換成本大幅降低至約四分之一。",
+      "why_it_matters": "降低全彩光固化 3D 列印的硬體維護成本，加速桌面級彩色列印進入消費與小型工作室市場。",
+      "tags": [
+        "Flashforge",
+        "全彩3D列印",
+        "硬件",
+        "Xaar",
+        "光固化"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338953/xaar-inkjet-head-powers-flashforge-cj270-full-color-desktop-3d-printer/"
+        }
+      ]
+    },
+    {
+      "title": "Velo3D 升級金屬列印軟體生態，加入 AI 粉末床校正與可列印性預測",
+      "category": "軟件",
+      "summary": "金屬 3D 列印廠商 Velo3D 推出 Assure 4.0，作為其軟體更新的第一階段，後續將陸續更新 Flow 8.0 與藍寶石印表機控制系統。新版全面引入 AI 與機器學習，用於即時粉末床修正以及事前預測列印成功率。",
+      "why_it_matters": "透過 AI 即時監控與修正粉末床缺陷，能顯著降低昂貴金屬列印失敗的風險。",
+      "tags": [
+        "Velo3D",
+        "金屬3D列印",
+        "軟件",
+        "AI",
+        "品質控制"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/velo3d-adds-ai-driven-powder-bed-correction-and-printability-prediction-across-its-metal-am-software-stack-290266/"
+        }
+      ]
+    },
+    {
+      "title": "環形雷射技術實現金屬線材 3D 列印無轉向沉積",
+      "category": "科研",
+      "summary": "瑞典西大學（University West）與 Cailabs 合作展示了一項金屬積層製造新架構，將金屬線材精確穿過環形雷射光束中心進行送絲。這項設計讓列印頭在連續變更列印方向時，無需機械旋轉送絲機構即可維持一致的熔池條件。",
+      "why_it_matters": "解決了線材金屬列印（DED/WAAM）在轉向時沉積不均的痛點，大幅提升複雜零件的成形一致性。",
+      "tags": [
+        "科研",
+        "金屬3D列印",
+        "雷射",
+        "線材沉積"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/ring-shaped-laser-lets-metal-3d-printer-change-direction-without-turning-the-wire-feeder-290464/"
+        }
+      ]
+    },
+    {
+      "title": "NASA 聯手約翰霍普金斯大學研發 3D 列印高溫合金數位孿生系統",
+      "category": "科研",
+      "summary": "NASA 蘭利研究中心與約翰霍普金斯大學簽署為期五年的太空行動協議，共同開發用於預測金屬 3D 列印發動機零件失效機理的數位孿生技術。研究結合蘭利中心的材料物理測試與約翰霍普金斯大學的電腦模擬建模。",
+      "why_it_matters": "加速太空推進器與航空結構件認證流程，推動 3D 列印金屬超合金邁向關鍵可靠性應用。",
+      "tags": [
+        "NASA",
+        "金屬3D列印",
+        "超合金",
+        "數位孿生",
+        "航天"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/nasa-and-johns-hopkins-partner-on-five-year-program-to-make-3d-printed-superalloys-tougher-290434/"
+        }
+      ]
+    },
+    {
+      "title": "金屬粉末大廠 6K 母公司擬透過 5.5 億美元 SPAC 登陸納斯達克",
+      "category": "產業",
+      "summary": "3D 列印金屬粉末製造商 6K Additive 的母公司 6K Inc. 宣佈與 SPAC 公司 D. Boral Acquisition I Corp. 達成合併協議，估值達 5.5 億美元，預計於 2027 年上半年在納斯達克上市。該筆資金將主要支持其在田納西州大型生產基地的建設。",
+      "why_it_matters": "金屬粉末上游材料商透過資本市場擴展產能，反映出積層製造與電池材料供應鏈的強勁整合需求。",
+      "tags": [
+        "6K Additive",
+        "產業",
+        "資本市場",
+        "金屬粉末",
+        "SPAC"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339059/6k-additives-parent-company-to-go-public-in-550m-nasdaq-deal/"
+        }
+      ]
+    },
+    {
+      "title": "初創 Verne AM 獲空中巴士投資，推動 SLS 打印雷達透鏡驗證",
+      "category": "應用",
+      "summary": "空中巴士旗下 Airbus Développement 宣佈支持法國初創公司 Verne Advanced Manufacturing（Verne AM）。該公司利用選擇性雷射燒結（SLS）技術搭配高性能聚合物，生產用於雷達、衛星通訊及無人機系統的射頻（RF）魯訥堡透鏡。",
+      "why_it_matters": "標誌著 SLS 高性能塑膠列印跨入高精密射頻及航天通訊硬件的實際量產認證。",
+      "tags": [
+        "SLS",
+        "空中巴士",
+        "Verne AM",
+        "航天",
+        "射頻透鏡"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/startup-verne-am-gains-airbus-backing-to-qualify-sls-printed-luneburg-lenses-290429/"
+        }
+      ]
+    },
+    {
+      "title": "Arcessio 收購 Castor 專利及 IP，強化零件整合與降本分析",
+      "category": "軟件",
+      "summary": "美國 AI 成本控制軟體商 Arcessio 收購了已停業的以色列 3D 列印分析軟體公司 Castor Technologies 的專利與工程智慧財產權。被收購的專利核心技術在於利用演算法識別可透過積層製造將多個機構件整合成單一零件的機會。",
+      "why_it_matters": "推動自動化設計評估（DfAM）工具發展，協助製造業更快速找出適合轉向 3D 列印的零件。",
+      "tags": [
+        "Castor",
+        "專利",
+        "軟體",
+        "DfAM",
+        "零件整合"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/arcessio-buys-castor-technologies-patent-and-engineering-ip-290293/"
+        }
+      ]
+    },
+    {
+      "title": "內布拉斯加創新工作室獲 NASA 380 萬美元資助開發無障礙 3D 模型",
+      "category": "開源",
+      "summary": "內布拉斯加大學林肯分校旗下的 Nebraska Innovation Studio 獲得 NASA 為期五年、共 380 萬美元的專案資助，專注於開發太陽系及天文教學的觸覺 3D 模組。相關模型檔案將完全開源免費提供下載，並適配多種桌面級 3D 列印機，以協助視障學生學習。",
+      "why_it_matters": "推動 3D 列印在特殊教育與科學普及的普惠應用，展現創客空間與開源模型的重要社會價值。",
+      "tags": [
+        "NASA",
+        "開源",
+        "教育",
+        "無障礙",
+        "創客"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/nebraska-innovation-studio-receives-3-8m-nasa-grant-for-tactile-solar-system-models-290470/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 15
+}
