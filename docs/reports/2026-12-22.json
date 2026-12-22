@@ -1,0 +1,197 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:56:06.266Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報：體內雙光子生物列印突破與金屬防偽技術進展",
+  "summary": "今日 3D 列印焦點涵蓋科研突破、國防航天應用及產業數據。科研方面，研究人員成功實現體內閉環雙光子聚合生物列印；英國 Instruct3D 獲得資助研發金屬 3D 列印內部防偽微結構。航天及工業方面，NASA 撥款資助結合 LPBF 與 DED 的米級混合金屬打印技術，韓國造船廠 Hanwha Ocean 亦聯手推動艦艇停產零件增材修復。此外，最新海關數據顯示中國 3D 列印機出口量呈現翻倍式暴增。",
+  "items": [
+    {
+      "title": "科研團隊發表體內閉環雙光子聚合（2PP）內窺鏡生物列印技術",
+      "category": "科研",
+      "summary": "研究人員於《Advanced Science》發表最新成果，展示如何利用內窺鏡在生物體內進行 3D 組織列印。該技術採用雙光子聚合（2PP）閉環系統，可實時監控微小至飛升（femtoliter）級別的體素，並調節激光以防止過熱，同時配合光學相干斷層掃描（OCT）輔助。",
+      "why_it_matters": "閉環微米級體內列印為微創組織修復與精準生物醫療開闢了全新路徑。",
+      "tags": [
+        "生物列印",
+        "雙光子聚合",
+        "醫療科技",
+        "科研"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338964/closed-loop-2pp-bioprinting-via-an-endoscope-in-the-body/"
+        }
+      ]
+    },
+    {
+      "title": "Instruct3D 獲 ARIA 資助研發金屬 3D 列印內部微結構加密防偽技術",
+      "category": "科研",
+      "summary": "英國金屬增材製造專家 Instruct3D 獲得英國高級研究與發明局（ARIA）撥款，展開為期 18 個月的「INSIGNIA」項目。該項目旨在利用雷射粉末床熔融（LPBF）技術，在金屬部件內部構建微觀結構以作為防偽特徵，令列印成品自帶真偽認證。",
+      "why_it_matters": "在金屬內部直接嵌入防偽特徵，可有效解決航天與關鍵零件的真偽認證和防偽難題。",
+      "tags": [
+        "LPBF",
+        "金屬打印",
+        "防偽技術",
+        "ARIA"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/instruct3d-wins-aria-funding-to-hide-cryptographic-signatures-inside-metal-3d-printed-parts-290527/"
+        }
+      ]
+    },
+    {
+      "title": "NASA 撥款 22.5 萬美元推動結合 LPBF 與 DED 的大型航天金屬混合列印",
+      "category": "應用",
+      "summary": "NASA 透過小型企業創新研發（SBIR）第一階段計劃提供最高 22.5 萬美元資助，鼓勵開發長度超過一米的高精度航天零件混合金屬增材製造方案。該項目由馬歇爾太空飛行中心主導，結合了雷射粉末床熔融（LPBF）與定向能量沉積（DED）技術。",
+      "why_it_matters": "結合兩種主流金屬工藝能突破大尺寸零件精度與列印速度的雙重瓶頸。",
+      "tags": [
+        "NASA",
+        "金屬打印",
+        "LPBF",
+        "DED",
+        "航天"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/nasa-offers-up-to-225000-to-print-metal-aerospace-parts-larger-than-one-meter-by-combining-lpbf-and-ded-290496/"
+        }
+      ]
+    },
+    {
+      "title": "中國 3D 列印機 2026 年前八個月出口量增長 90% 達 502 萬台",
+      "category": "產業",
+      "summary": "赤兔系統（Chitu Systems）引述海關數據指出，2026 年前八個月中國 3D 列印機出口量按年大增 90%，達到約 502 萬台；出口金額更上升 103.4%，達到 131.78 億元人民幣。僅用八個月時間，出口總量已接近 2025 全年水平。",
+      "why_it_matters": "消費與桌面級 3D 列印機在全球市場的普及度正加速爆發。",
+      "tags": [
+        "產業數據",
+        "赤兔系統",
+        "出口貿易",
+        "市場趨勢"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/338920/chinas-3d-printing-boom-by-the-numbers/"
+        }
+      ]
+    },
+    {
+      "title": "Lincsolution 攜手韓華海洋以 3D 列印修復艦艇與潛艇停產零件",
+      "category": "應用",
+      "summary": "韓國 3D 列印企業 Lincsolution 與造船巨頭韓華海洋（Hanwha Ocean）簽訂合作備忘錄，將增材製造技術應用於海軍艦艇及潛艇的維修與大修（MRO）。此合作針對海軍裝備維護中零件停產、難以尋找替換品的長期痛點。",
+      "why_it_matters": "現場按需增材製造能大幅縮短老舊軍事與重工裝備的停機維修週期。",
+      "tags": [
+        "國防應用",
+        "韓華海洋",
+        "MRO",
+        "船舶維修"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/lincsolution-and-hanwha-ocean-to-3d-print-discontinued-parts-for-naval-ships-and-submarines-290491/"
+        }
+      ]
+    },
+    {
+      "title": "南韓選址全州市投資 105 億韓元興建食品 3D 列印研發支援中心",
+      "category": "產業",
+      "summary": "南韓農林畜產食品部選定全州市建設專注於食品 3D 列印的食品科技研發支援中心。該項目總預算為 105 億韓元，其中一半由國家財政出資，建築預計於 2029 年下半年竣工，旨在推動食品科技產業化發展。",
+      "why_it_matters": "國家級政策與資金支持將推動食品 3D 列印走向標準化與規模研發。",
+      "tags": [
+        "食品列印",
+        "南韓",
+        "政策資助",
+        "食品科技"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/south-korea-selects-jeonju-for-krw-10-5-billion-3d-food-printing-research-center-290516/"
+        }
+      ]
+    },
+    {
+      "title": "社群深入探討 FDM 3D 列印物品接觸食品的安全性與細菌疑慮",
+      "category": "安全",
+      "summary": "針對 3D 列印器具接觸食材的健康隱憂，知名創客頻道 CNC Kitchen 的 Stefan 重新探討過去堅持「FDM 物件絕不能碰食物」的立場，指出實際情況未必需要如此絕對。除了耗材原料安全外，探討重點亦涵蓋 FDM 列印環境的非無菌狀態及成形表面容易藏菌的潛在風險。",
+      "why_it_matters": "釐清列印耗材與層紋結構對食品衛生的真實影響，有助創客客觀評估廚房器具製作風險。",
+      "tags": [
+        "食品安全",
+        "FDM",
+        "耗材安全",
+        "CNC Kitchen"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/21/questioning-the-food-safety-aspects-of-3d-printed-objects/"
+        }
+      ]
+    },
+    {
+      "title": "創客利用 FDM 螺旋花瓶模式成功列印出留聲機蠟筒唱片",
+      "category": "開源",
+      "summary": "在愛迪生發明留聲機唱筒的百年後，創客 Unnecessary Automation 示範了利用一般 FDM 3D 列印機自製可播放的音訊圓筒。其關鍵在於將音訊波形編碼直接轉換為 G-code，並透過連續單層挤出的花瓶模式（vase mode）在圓筒表面印出實體音軌槽。",
+      "why_it_matters": "展示了直接將音頻波形轉換為 G-code 實體軌跡的極致運動控制應用潛力。",
+      "tags": [
+        "FDM",
+        "G-code",
+        "創客",
+        "留聲機唱筒"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 18
+}
