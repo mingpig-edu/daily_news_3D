@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T03:14:34.985Z",
+  "model": null,
+  "models": {
+    "editorial": null
+  },
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2026-12-24",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（fetch failed）。",
+  "items": [
+    {
+      "title": "China’s 3D Printing in 2026: From Equipment Exports to Production at Scale",
+      "category": "硬件／產業",
+      "summary": "In 2026, a central question for China’s 3D printing industry has shifted from whether it can manufacture complex parts to whether it can deliver products consistently, reliably, and economically. I attended this year’s Additive Manufacturing Conference China 2026 , held November ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339216/chinas-3d-printing-in-2026-from-equipment-exports-to-production-at-scale/"
+        }
+      ]
+    },
+    {
+      "title": "Researchers Propose Self-Adjusting Laser for 3D Printing Implants Inside the Body",
+      "category": "材料",
+      "summary": "Researchers from Vilnius University (VU), the University of Stuttgart and the University of Milano-Bicocca have proposed a control framework that would let a laser adjust itself in real time while 3D printing implants directly inside living tissue. Published in Advanced Science, ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/researchers-propose-self-adjusting-laser-for-3d-printing-implants-inside-the-body-290648/"
+        }
+      ]
+    },
+    {
+      "title": "Where Does AM Fit into the Physical AI Investment Cycle? Part II",
+      "category": "軟件／開源",
+      "summary": "Earlier this month, I wrote about where additive manufacturing (AM) fits amidst the rotation into physical AI investment currently taking hold in the global business cycle. This was prompted by an S&P Global article that found investments in applications like industrial enterpris",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339120/where-does-additive-manufacturing-fit-into-the-physical-ai-investment-cycle-pt-2/"
+        }
+      ]
+    },
+    {
+      "title": "3D Printing News Briefs, December 23, 2026: Point-of-Care Biofabrication, Fitness Tracker, & More",
+      "category": "材料",
+      "summary": "In today’s 3D Printing News Briefs, we’re talking about printed electronics, and then moving on to bioprinting research. We’ll end with consumer goods. Read on for all the details, and happy holidays! Henkel Launches Silver-Plated Copper Ink for Printed Electronics Henkel has lau",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339282/3d-printing-news-briefs-12-23-2026/"
+        }
+      ]
+    },
+    {
+      "title": "ABB Robotics and Meltio Expand U.S. Partnership to Cut Metal Part Production From Three Days to Three Hours",
+      "category": "應用／科研",
+      "summary": "ABB Robotics and metal additive manufacturing (metal AM) company Meltio are building on their partnership to help American manufacturers print and repair metal components at their own sites, so they rely less on overseas supply chains. The effort centers on the U.S.-assembled Mel",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/abb-robotics-and-meltio-expand-u-s-partnership-to-cut-metal-part-production-from-three-days-to-three-hours-290595/"
+        }
+      ]
+    },
+    {
+      "title": "AML3D Signs Agreement with DEFENSE MARITIME SOLUTIONS for Wire Arc Additive Manufacturing",
+      "category": "硬件／產業",
+      "summary": "Australian wire arc additive manufacturing firm AML3D has signed a deal with DEFENSE MARITIME SOLUTIONS (DMS). AML3D offers some services in WAAM, but mainly sells containerized WAAM units with localized gas shielding. The company is focused on US defense opportunities and report",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339303/aml3d-signs-deal-with-defense-maritime-solutions/"
+        }
+      ]
+    },
+    {
+      "title": "A Flying Whale, Some Strings Attached",
+      "category": "材料",
+      "summary": "We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It’s mostly built from hand-cut cardboard and hot glue, with the whole thing weighing in at 6.5 kilograms. Paint",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/"
+        }
+      ]
+    },
+    {
+      "title": "3D Printing Industry review of the year: March 2026",
+      "category": "材料",
+      "summary": "BASF’s start-up of a production plant for 3D printed catalysts in Ludwigshafen gave March one of its clearest examples of additive manufacturing entering an established industrial process. The chemical group had already supplied printed catalysts to internal and external customer",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-march-2026-290566/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 23
+}
