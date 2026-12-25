@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T03:05:57.704Z",
+  "model": "gemini-3.6-flash",
+  "models": {
+    "editorial": "gemini-3.6-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報",
+  "summary": "今日 3D 列印領域重點包括：HeyGears 發表桌面級全彩列印機與牙科系統；Jacobs Institute 3D 列印解剖模型獲美國 FDA 510(k) 認證；DARPA 資助 640 萬美元研發植物基樹脂；芬蘭研究團隊透過 3D 列印填充結構大幅提升矽膠剛性；以及 MIT 利用桌面 3D 列印開發 Y-zipper 可變形結構等最新進展。",
+  "items": [
+    {
+      "title": "HeyGears 展示 G1X 桌面全彩 3D 列印機與 A3D 牙科列印系統",
+      "category": "硬件",
+      "summary": "HeyGears 於 Formnext 展覽展示 G1X 桌面級全彩數位材料噴射 3D 列印機，旨在降低小型工作室採用全彩列印的門檻。同時，該公司亦介紹了針對牙科實驗室設計的 A3D 3D 列印解決方案，進一步推動數位牙科工作流程。",
+      "why_it_matters": "將昂貴的工業級全彩材料噴射技術帶入桌面級設備，降低了設計工作室與牙科診所的技術與成本門檻。",
+      "tags": [
+        "HeyGears",
+        "桌面3D列印機",
+        "全彩列印",
+        "牙科應用"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/heygears-shows-the-g1x-for-full-colour-desktop-printing-and-the-a3d-for-dental-labs-at-formnext-290753/"
+        }
+      ]
+    },
+    {
+      "title": "Jacobs Institute 3D 列印解剖模型獲美國 FDA 510(k) 認證",
+      "category": "應用",
+      "summary": "美國 Jacobs Institute 的患者特定 3D 列印解剖模型正式獲得美國 FDA 510(k) 醫療器材認證。這些模型主要應用於心血管及神經解剖學領域的臨床診斷，標誌著該機構在醫療 3D 列印產品應用的重大突破。",
+      "why_it_matters": "FDA 認證確認了 3D 列印模型在精準醫療診斷中的安全性與實用性，有助加快客製化醫療模型的臨床推廣。",
+      "tags": [
+        "醫療應用",
+        "FDA認證",
+        "解剖模型",
+        "心血管"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/"
+        }
+      ]
+    },
+    {
+      "title": "DARPA 資助 640 萬美元研發國防用植物基 3D 列印樹脂",
+      "category": "材料",
+      "summary": "由賓夕法尼亞州立大學領導的研究團隊獲得 DARPA 提供 640 萬美元的多年期資助計畫。該計畫旨在開發以植物原料為基礎的 3D 列印樹脂，以減少國防製造業對石油化學原料的依賴。",
+      "why_it_matters": "推進環保材料研發，並可減輕國防供應鏈對傳統石油基材料的依賴與風險。",
+      "tags": [
+        "DARPA",
+        "光敏樹脂",
+        "生物基材料",
+        "國防製造"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/"
+        }
+      ]
+    },
+    {
+      "title": "芬蘭學者利用 3D 列印增強結構提升矽膠剛性達 12.8 倍",
+      "category": "科研",
+      "summary": "芬蘭坦佩雷大學與奧博學術大學的研究團隊開發出一項新技術，透過 3D 列印的特定幾何形狀增強顆粒作為填充物。該方法成功將矽膠複合材料的剛性提高高達 12.8 倍。",
+      "why_it_matters": "引入幾何形狀作為調控材料機械性能的新維度，為軟體機器人與柔性材料設計帶來更靈活的調校空間。",
+      "tags": [
+        "材料科學",
+        "矽膠複合材料",
+        "軟體機器人",
+        "學術研究"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-printed-fillers-make-silicone-up-to-12-8-times-stiffer-290719/"
+        }
+      ]
+    },
+    {
+      "title": "MIT CSAIL 運用 3D 列印打造 Y-zipper 可變形剛性結構",
+      "category": "科研",
+      "summary": "麻省理工學院 CSAIL 團隊利用桌面 3D 列印技術開發出 Y-zipper 概念結構。該設計將三條柔性列印條結合，經由拉鍊結構拉合後即可鎖定成為具承重能力的剛性結構，並已成功應用於帳篷支架及四足機器人原型。",
+      "why_it_matters": "展現了桌面 3D 列印在便攜式可變形結構與機器人構件設計上的創新應用潛力。",
+      "tags": [
+        "MIT",
+        "桌面3D列印",
+        "可變形結構",
+        "機器人"
+      ],
+      "sources": [
+        {
+          "title": "Bambu Lab Blog",
+          "uri": "https://blog.bambulab.com/flexible-strips-rigid-structures-how-y-zipper-takes-shape-with-3d-printing/"
+        }
+      ]
+    },
+    {
+      "title": "德國團隊獲資助開發工業級回收高分子 3D 列印耗材",
+      "category": "材料",
+      "summary": "德國 TH Köln 與高分子專家 Poly-IQ 合作開展 naTHan 研究計畫，獲得聯邦經濟與氣候行動部約 22 萬歐元資助。該項目旨在為工業級 3D 列印開發高性能的回收高分子線材與複合材料。",
+      "why_it_matters": "加快循環經濟在工業 3D 列印領域的落地，提升回收塑膠材料於高規格製造中的實用價值。",
+      "tags": [
+        "回收材料",
+        "工業製造",
+        "高分子線材",
+        "循環經濟"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/th-koln-and-poly-iq-target-industrial-3d-printing-with-recycled-polymers-290710/"
+        }
+      ]
+    },
+    {
+      "title": "Continuous Composites 連續纖維 3D 列印技術邁向工業化量產",
+      "category": "產業",
+      "summary": "Continuous Composites 將於 2027 年啟用位於華盛頓的新工程設施，並在俄亥俄州展開製造合作。該公司專利 Continuous Fiber 3D Printing (CF3D) 技術結合機器人、軟件與複合材料，協助客戶將輕量化高性能構件推向大規模量產。",
+      "why_it_matters": "突破傳統複合材料製造高昂且複雜的瓶頸，推動自動化連續纖維 3D 列印技術於工業量產的實際應用。",
+      "tags": [
+        "Continuous Composites",
+        "連續纖維",
+        "工業量產",
+        "複合材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339208/continuous-composites-brings-fiber-3d-printing-closer-to-industrial-production/"
+        }
+      ]
+    },
+    {
+      "title": "創客編寫 G-code 讓 Bambu Lab P2S 發聲演奏聖誕樂曲",
+      "category": "開源",
+      "summary": "社群創客 Ryan 透過為 Bambu Lab P2S 撰寫專屬 G-code 腳本，利用印表機列印頭移動速度控制音高，成功演奏節日樂曲《Carol of the Bells》。該計畫無需修改韌體，亦不會影響原廠保固。",
+      "why_it_matters": "展示了無需改動硬件或韌體即可透過控制指令拓展 3D 列印機趣味應用與社群創客的創意。",
+      "tags": [
+        "Bambu Lab",
+        "G-code",
+        "創客社群",
+        "開源專案"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 23
+}
