@@ -1,0 +1,168 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T02:59:40.837Z",
+  "model": null,
+  "models": {
+    "editorial": null
+  },
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2026-12-26",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（fetch failed）。",
+  "items": [
+    {
+      "title": "2027 Outlook & Predictions: Desktop Material Extrusion",
+      "category": "材料",
+      "summary": "The fastest-growing segment in additive manufacturing is desktop material extrusion. This competitive segment has been jolted by a new software-centric approach to digitizing extrusion. In my estimation, Bambu Lab could generate around $2.5 billion in revenue in 2026, making it p",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Bambu Lab",
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/337754/2027-outlook-predictions-desktop-material-extrusion/"
+        }
+      ]
+    },
+    {
+      "title": "HeyGears shows the G1X for full-colour desktop printing and the A3D for dental labs at Formnext",
+      "category": "材料",
+      "summary": "At Formnext 2026 in Frankfurt, Wayne Liu, product manager at HeyGears, described how the team behind the G1X set out to put full-colour digital material jetting within reach of a small studio when a single industrial printhead can cost tens of thousands of dollars. His colleague,",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/heygears-shows-the-g1x-for-full-colour-desktop-printing-and-the-a3d-for-dental-labs-at-formnext-290753/"
+        }
+      ]
+    },
+    {
+      "title": "XTPL Sells ODRA System in Germany as AM Electronics Looks Poised for Growth",
+      "category": "硬件／產業",
+      "summary": "We can only guess at this point what’s gonna happen with the semiconductor capital equipment (semicap) supply chain in 2027. The US Congress recently passed legislation to tighten export controls related to AI, and one of the main pillars of the legislation—the Multilateral Align",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Resin"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339357/xtpl-sells-odra-system-in-germany-as-am-electronics-looks-poised-for-growth/"
+        }
+      ]
+    },
+    {
+      "title": "Jacobs Institute receives FDA clearance for 3D printed anatomical models",
+      "category": "應用／科研",
+      "summary": "The Jacobs Institute (JI), a nonprofit medical device innovation center based in Buffalo, New York, has received US Food and Drug Administration (FDA) 510(k) clearance for its patient-specific 3D printed anatomical models. The models are intended for diagnostic purposes in cardio",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/"
+        }
+      ]
+    },
+    {
+      "title": "DARPA awards $6.4M to develop plant-derived 3D printing resins",
+      "category": "材料",
+      "summary": "A research consortium led by Pennsylvania State University (Penn State) has received a $6.4 million multi-year funding agreement from the Defense Advanced Research Projects Agency (DARPA) to develop plant-derived resins for 3D printing and reduce reliance on petroleum-based chemi",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Resin",
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/"
+        }
+      ]
+    },
+    {
+      "title": "Babcock’s £8 billion submarine maintenance deal: where additive manufacturing fits",
+      "category": "硬件／產業",
+      "summary": "The UK Ministry of Defence has awarded Babcock an £8 billion agreement covering submarine maintenance, engineering and naval base support at Devonport and Clyde. Announced on November 26, the five-year Gateway Agreement introduces incentives to accelerate maintenance and return s",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/"
+        }
+      ]
+    },
+    {
+      "title": "Autonomous Warfare Part 1: State of Art",
+      "category": "硬件／產業",
+      "summary": "In 2020, I started a 17-part series on Drone Swarms . Two years before Russia’s invasion of Ukraine proved the thesis that drone swarms would forever change war, we detailed the landscape in that series. Core predictions in the series were that mass volume would beat out high-end",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/335828/autonomous-warfare-part-1-state-of-art/"
+        }
+      ]
+    },
+    {
+      "title": "Continuous Composites Brings Fiber 3D Printing Closer to Industrial Production",
+      "category": "材料",
+      "summary": "Designing lightweight, high-performance composite components doesn’t necessarily mean they will be easy or affordable to manufacture. Idaho-based Continuous Composites has been tackling this problem with its own 3D printing technology. The company is heading into 2027 with a new ",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339208/continuous-composites-brings-fiber-3d-printing-closer-to-industrial-production/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 19
+}
