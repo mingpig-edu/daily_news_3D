@@ -1,6 +1,14 @@
 {
-  "latest": "2026-12-26",
+  "latest": "2026-12-27",
   "reports": [
+    {
+      "date": "2026-12-27",
+      "file": "2026-12-27.json",
+      "generated_at": "2026-12-27T02:33:49.433Z",
+      "items": 8,
+      "model": "gemini-3.8-flash",
+      "mode": "rss-plus-gemini"
+    },
     {
       "date": "2026-12-26",
       "file": "2026-12-26.json",

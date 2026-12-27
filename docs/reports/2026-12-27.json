@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T02:33:49.433Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報 (2026年12月27日)",
+  "summary": "今日情報焦點涵蓋 Jacobs Institute 客製化 3D 列印解剖模型獲美國 FDA 510(k) 認證、DARPA 撥款 640 萬美元研發植物衍生光固化樹脂，以及工業級黏著劑噴射廠商 ExOne 收購數位鑄造平台 CASTFAST。此外，HeyGears 展出全彩桌面材料噴射設備，Velo3D 推出機隊管理軟件新版本，多項複合材料科研與桌面擠出市場亦展現強勁增長勢頭。",
+  "items": [
+    {
+      "title": "Jacobs Institute 客製化 3D 列印解剖模型獲美國 FDA 510(k) 認證",
+      "category": "應用",
+      "summary": "美國紐約醫療器材創新機構 Jacobs Institute 宣佈，其針對心血管與神經解剖學設計的病患專屬 3D 列印解剖模型正式獲得美國 FDA 510(k) 許可。該解剖模型專門用於臨床診斷用途，協助醫生評估複雜病況。這是該機構首項取得 FDA 510(k) 核准的 3D 列印醫療產品。",
+      "why_it_matters": "標誌著 3D 列印客製化病患模型在嚴謹的醫療監管合規上取得關鍵進展，加速精準醫療與複雜手術規劃的普及。",
+      "tags": [
+        "醫療應用",
+        "FDA認證",
+        "解剖模型",
+        "心血管醫療"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/"
+        }
+      ]
+    },
+    {
+      "title": "DARPA 撥款 640 萬美元資助研發植物基 3D 列印樹脂",
+      "category": "材料",
+      "summary": "由賓夕法尼亞州立大學帶領的研究團隊獲得美國國防高等研究計劃署（DARPA）高達 640 萬美元的多年度資助。該計劃旨在開發由植物提煉的 3D 列印樹脂，重點降低國防與工業製造對石油基化學品的長期依賴。",
+      "why_it_matters": "推動光固化光敏材料轉向可再生來源，既減少碳足跡亦有助加強關鍵工業供應鏈的自主性。",
+      "tags": [
+        "光敏樹脂",
+        "生物基材料",
+        "DARPA",
+        "環保材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/"
+        }
+      ]
+    },
+    {
+      "title": "ExOne 收購數位鑄造平台 CASTFAST 拓展增材砂模網絡",
+      "category": "產業",
+      "summary": "工業級黏著劑噴射（Binder Jetting）龍頭 ExOne Global Holdings 完成收購工業鑄件數位採購平台 CASTFAST。透過本次收購，ExOne 將業務範疇由 3D 列印砂模與砂芯直接延伸至終端鑄件成品交付。該整合預計將藉由 CASTFAST 現有網絡進一步帶動市場對 3D 列印砂模的需求。",
+      "why_it_matters": "打通了 3D 列印砂模與下游金屬鑄造採購的數位通路，顯著縮短傳統鑄件的生產交付週期。",
+      "tags": [
+        "ExOne",
+        "黏著劑噴射",
+        "砂模3D列印",
+        "產業收購"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/exone-acquires-castfast-to-expand-digital-casting-network-290724/"
+        }
+      ]
+    },
+    {
+      "title": "黑格科技展示 G1X 桌面全彩列印機與 A3D 齒科加工系統",
+      "category": "硬件",
+      "summary": "HeyGears（黑格科技）於 Formnext 展出 G1X 桌面級全彩數位材料噴射系統，嘗試打破以往工業級彩色噴頭昂貴的限制，讓小型工作室亦能負擔全彩 3D 列印。同時，團隊展示了專為齒科加工廠設計的 A3D 系統，藉此優化牙科日常製作排程與生產效率。",
+      "why_it_matters": "全彩噴墨列印技術進一步走向小型化與桌面化，大幅降低專業創意工作室及牙科領域的設備投資門檻。",
+      "tags": [
+        "HeyGears",
+        "全彩3D列印",
+        "牙科應用",
+        "材料噴射"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/heygears-shows-the-g1x-for-full-colour-desktop-printing-and-the-a3d-for-dental-labs-at-formnext-290753/"
+        }
+      ]
+    },
+    {
+      "title": "Velo3D 發佈 Flow 8.0 與 Assure 4.0 軟件支援金屬列印機隊運作",
+      "category": "軟件",
+      "summary": "金屬增材製造商 Velo3D 推出最新版本的 Flow 8.0 列印準備軟件及 Assure 4.0 品質保證軟件，協助客戶提升調度與管理 3D 列印機隊的效率。同期間，中佛羅里達大學亦展開利用鹽類使陶瓷 3D 列印更具可持續性的新研究。",
+      "why_it_matters": "工業金屬增材製造加速邁向工廠規模化量產，高度自動化的機隊管理與品質監控軟件已成核心競爭力。",
+      "tags": [
+        "Velo3D",
+        "金屬3D列印",
+        "切片軟件",
+        "機隊管理"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339297/3d-printing-news-briefs-12-26-2026/"
+        }
+      ]
+    },
+    {
+      "title": "芬蘭學者利用 3D 列印幾何填充微粒使矽膠剛度提升近 13 倍",
+      "category": "科研",
+      "summary": "芬蘭坦佩雷大學與奧博學術大學的研究團隊利用 3D 列印強化微粒製作矽膠複合材料，使其剛度達到純矽膠的 12.8 倍。研究團隊將單一微粒的幾何結構作為全新設計變量，藉此精準調控軟質複合材料的力學性能。",
+      "why_it_matters": "確立了一種透過微觀幾何設計精確調節彈性體剛度的新方法，對軟體機械人與新型工程複材研發具有重要參考價值。",
+      "tags": [
+        "複合材料",
+        "矽膠材料",
+        "前沿科研",
+        "材料力學"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-printed-fillers-make-silicone-up-to-12-8-times-stiffer-290719/"
+        }
+      ]
+    },
+    {
+      "title": "Continuous Composites 擴展設施加速連續纖維 3D 列印產業化",
+      "category": "硬件",
+      "summary": "連續纖維 3D 列印公司 Continuous Composites 宣佈啟用位於華盛頓州的新工程中心，並於俄亥俄州展開製造協作。其專利 CF3D 技術整合工業機械人、控制軟件及複合材料，正與多個客戶合作驗證高性能輕量化零件的規模化量產可行性。",
+      "why_it_matters": "展示了連續纖維自動化列印在航空及高端製造領域由原型試製跨向規模化生產的切實進展。",
+      "tags": [
+        "連續纖維",
+        "複合材料",
+        "機械人3D列印",
+        "工業量產"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339208/continuous-composites-brings-fiber-3d-printing-closer-to-industrial-production/"
+        }
+      ]
+    },
+    {
+      "title": "產業展望：桌面擠出技術加速普及，Bambu Lab 2026年營收估達 25 億美元",
+      "category": "產業",
+      "summary": "增材製造最新市場分析顯示，桌面材料擠出（FDM/FFF）已成為增長最迅猛的板塊，並在軟件中心化策略推動下邁入新階段。報告估計 Bambu Lab 2026 年營收或達 25 億美元，高可靠度桌面設備正集體進入全球企業端，承擔原型以至終端零件生產任務。",
+      "why_it_matters": "印證桌面級 3D 列印設備已擺脫玩具定位，憑藉高穩定性與智能軟件深度滲透至各類商業與工業生產流程。",
+      "tags": [
+        "BambuLab",
+        "桌面3D列印",
+        "市場展望",
+        "FDM"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/337754/2027-outlook-predictions-desktop-material-extrusion/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 17
+}
