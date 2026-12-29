@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:38:40.315Z",
+  "model": "gemini-3.6-flash",
+  "models": {
+    "editorial": "gemini-3.6-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報 (2026-12-29)",
+  "summary": "今日重點關注開源金屬 3D 列印技術突破、工業級軟件升級與企業收購動向，以及 2026 年增材製造產業回顧與 Bambu Lab 的亮眼業績。",
+  "items": [
+    {
+      "title": "OISK 開源金屬 3D 列印機登場",
+      "category": "開源",
+      "summary": "OISK（Open Industrial Starter Kit）是一項完全開源的金屬 3D 列印機項目，採用雷射粉末床熔融（LPBF）技術。該項目旨在降低金屬列印門檻，推動平價金屬增材製造技術的普及。",
+      "why_it_matters": "開源 LPBF 技術有助打破高昂的工業級金屬 3D 列印壁壘，為社群與小型製造商帶來低成本金屬加工的可能性。",
+      "tags": [
+        "開源",
+        "金屬3D列印",
+        "LPBF",
+        "硬件"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/"
+        }
+      ]
+    },
+    {
+      "title": "Velo3D 發布機隊軟件 updates 與 ExOne 收購 CASTFAST",
+      "category": "軟件",
+      "summary": "Velo3D 推出 Flow 8.0 與 Assure 4.0 軟件更新，協助用戶提升 3D 列印機隊管理與品質監控效率。同時，ExOne 宣佈收購數位採購平台 CASTFAST，以進一步擴展砂模與型芯列印市場。",
+      "why_it_matters": "展示了工業級 3D 列印正加速走向自動化機隊管理與數位化供應鏈整合。",
+      "tags": [
+        "Velo3D",
+        "ExOne",
+        "機隊管理",
+        "企業收購"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339297/3d-printing-news-briefs-12-26-2026/"
+        }
+      ]
+    },
+    {
+      "title": "2026 增材製造回顧：Bambu Lab 年營收估達 25 億美元",
+      "category": "產業",
+      "summary": "2026 年增材製造市場在桌面級裝置普及與軍工需求帶動下顯著成長。其中 Bambu Lab 表現亮眼，年度預估營收達到 25 億美元，成為推動桌面與企業級市場擴展的主要力量。",
+      "why_it_matters": "桌面級 3D 列印龍頭業績暴增，凸顯消費級與輕工業市場對高效能 3D 列印設備的需求強勁。",
+      "tags": [
+        "Bambu Lab",
+        "產業趨勢",
+        "桌面3D列印",
+        "市場報告"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339230/2026-in-additive-manufacturing-a-year-in-review-predictions-for-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Beehive Industries 採購 30 台 EOS 金屬列印機",
+      "category": "產業",
+      "summary": "Beehive Industries 投入 5000 萬美元購入 30 台 EOS M4 ONYX 金屬 3D 列印機，部署於科羅拉多州與田納西州廠房。此舉將使其 EOS 機隊規模擴增至 50 台，全力加速噴射引擎零部件的量產。",
+      "why_it_matters": "反映出航天與國防製造業正擴大金屬增材製造機隊規模，進入大規模量產階段。",
+      "tags": [
+        "EOS",
+        "Beehive Industries",
+        "航天",
+        "金屬3D列印"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-june-2026-290791/"
+        }
+      ]
+    },
+    {
+      "title": "Filamentive 探討環保永續 3D 列印耗材趨勢",
+      "category": "材料",
+      "summary": "英國耗材製造商 Filamentive 創辦人 Ravi Toor 在專訪中回顧了過去十多年 3D 列印耗材市場的演變。內容重點探討可持續發展材料的推廣挑戰，以及高品質回收線材在市場上的轉型與應用。",
+      "why_it_matters": "環保與資源回收成為 3D 列印材料發展的重要方向，促使製造商提供更具永續性的耗材方案。",
+      "tags": [
+        "Filamentive",
+        "耗材",
+        "環保材料",
+        "永續發展"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/337853/3dpod-326-sustainable-materials-with-ravi-toor-filamentive/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 8
+}
