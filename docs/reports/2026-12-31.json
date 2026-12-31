@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T03:42:03.452Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報 (2026-12-31)",
+  "summary": "今日焦點涵蓋多項工業與科研突破：德國大學透過改良鋼合金使 3D 列印節能達 60%、賓州州立大學發表可精準預測金屬列印件斷裂的計算模型，以及韓國團隊研發出集水量提升 7 倍的集霧器。產業方面，奧地利 DLP 打印機廠商 Genera 聲請破產，而 ICON 則順利建成首批 9.9 萬美元平價 3D 列印住宅。",
+  "items": [
+    {
+      "title": "波鴻魯爾大學研發節能鋼材 3D 列印技術，能耗大降 60%",
+      "category": "科研",
+      "summary": "德國波鴻魯爾大學（Ruhr University Bochum）透過改良鋼合金配方並優化積層製造工藝，應用於刀具與手術器械的製造。研究結果顯示，相比傳統製程，新方法成功節省高達 60% 的能源以及 70% 的原材料消耗。",
+      "why_it_matters": "此技術顯著降低金屬增材製造的能耗與原料成本，為手術器械與工業刀具的低碳生產提供可行方案。",
+      "tags": [
+        "金屬3D列印",
+        "節能技術",
+        "科研",
+        "手術器械"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/ruhr-university-cuts-energy-use-in-steel-3d-printing-by-up-to-60-290859/"
+        }
+      ]
+    },
+    {
+      "title": "賓州州立大學開發金屬 3D 列印失效預測模型",
+      "category": "科研",
+      "summary": "美國賓州州立大學團隊開發出一套計算模型，用作預測內部缺陷對複雜金屬 3D 列印零件結構性能的影響。該模型在 Ti-6Al-4V 鈦合金支架的實驗驗證中，成功準確預測了 17 個測試樣本中 16 個的斷裂位置。",
+      "why_it_matters": "能夠精確預測內部氣孔與缺陷引起的斷裂點，大幅提升金屬列印關鍵部件在航空航天等高應力應用中的安全評估效率。",
+      "tags": [
+        "金屬3D列印",
+        "質量控制",
+        "鈦合金",
+        "科研"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/penn-state-model-predicts-metal-3d-printed-part-failure-290871/"
+        }
+      ]
+    },
+    {
+      "title": "奧地利 DLP 打印機製造商 Genera 申請破產",
+      "category": "產業",
+      "summary": "奧地利光固化（DLP）3D 列印機製造商 Genera（GENERA PRINTER GmbH）已主動向維也納商事法院申請破產，法院於 2026 年 12 月 21 日正式立案。根據債權人協會 KSV1870 的通知，債權人申報期限至 2027 年 2 月 4 日為止。",
+      "why_it_matters": "顯示工業級光固化設備市場競爭依然激烈，歐洲部分中高階 3D 列印硬件製造商面臨嚴峻的資金與營運考驗。",
+      "tags": [
+        "DLP",
+        "產業動態",
+        "破產",
+        "光固化"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/genera-files-for-bankruptcy-in-vienna-creditor-claims-due-february-4-290858/"
+        }
+      ]
+    },
+    {
+      "title": "Firestorm Labs 於美軍基地現場列印並成功試飛兩款無人機",
+      "category": "應用",
+      "summary": "無人機製造商 Firestorm Labs 在加州愛德華茲空軍基地利用其名為 xCell 的可部署製造系統，於一週內完成兩款從未製造過的飛機列印與組裝。這兩款包含定翼無人機及四軸飛行器的設計檔案均由美國空軍臨時提供，並在活動結束前成功升空飛行。",
+      "why_it_matters": "驗證了分散式與前線現場 3D 列印快速生產軍用無人機的可行性，大幅縮短裝備應急交付周期。",
+      "tags": [
+        "無人機",
+        "國防應用",
+        "現場製造",
+        "應用"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/firestorm-labs-3d-prints-and-flies-two-unfamiliar-drones-at-edwards-air-force-base-290804/"
+        }
+      ]
+    },
+    {
+      "title": "韓國全北大學開發 3D 列印集霧器，集水量提升 7 倍",
+      "category": "科研",
+      "summary": "南韓全北大學研究團隊開發出一種無需物理掩模的 3D 列印技術，可在同一件物體上同時製造出疏水與親水區域。利用此技術製成的球形與圓柱形集霧器，在模擬霧氣環境中收集的水量比扁平設計高出約七倍，其中球形設計達到 3,158 mg/cm² 的集水量。",
+      "why_it_matters": "展示了單一物件表面微觀潤濕性梯度的精密製造能力，對缺水地區的高效集水裝置開發具重要科研價值。",
+      "tags": [
+        "表面處理",
+        "科研",
+        "功能材料",
+        "仿生技術"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-printed-fog-harvesters-collect-seven-times-more-water-than-flat-design-290800/"
+        }
+      ]
+    },
+    {
+      "title": "ICON 交付首批 9.9 萬美元平價 3D 列印住宅",
+      "category": "應用",
+      "summary": "建築科技公司 ICON 在德州奧斯汀的 Community First! Village 建造並配備完成四座 3D 列印住宅，正式將其 Initiative 99 建築設計競賽的兩套獲獎方案落地。該競賽旨在探索建築成本控制在 9.9 萬美元以內的住房方案，公司同時宣布啟動該項目的第二階段。",
+      "why_it_matters": "證明了大型混凝土 3D 列印技術在壓低建築成本與建造可負擔房屋方面的實質落地能力。",
+      "tags": [
+        "建築3D列印",
+        "平價住宅",
+        "ICON",
+        "應用"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/icon-completes-four-3d-printed-homes-from-its-99000-housing-competition-290797/"
+        }
+      ]
+    },
+    {
+      "title": "AIRION 兩週內完成 U-2 偵察機飛行員排尿系統 3D 列印改良",
+      "category": "應用",
+      "summary": "AIRION 利用 3D 列印技術為 U-2 高空偵察機飛行員調整機上排尿系統（AIRUS），在完成初步評估僅約兩週後便將改良版本送返加州比爾空軍基地。該系統針對飛行員穿著的全壓服進行專門調整，目前正由基地的女性飛行員進行評估測試。",
+      "why_it_matters": "突顯 3D 列印在小批量人體工學裝備及高難度穿戴系統中極高的快速迭代與客製化優勢。",
+      "tags": [
+        "人體工學",
+        "航空航天",
+        "快速成型",
+        "應用"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/airion-reworks-u-2-pilot-relief-system-in-two-weeks-with-3d-printing-290772/"
+        }
+      ]
+    },
+    {
+      "title": "PostProcess Technologies 取得無 IPA 光固化樹脂清洗劑專利",
+      "category": "材料",
+      "summary": "後處理方案商 PostProcess Technologies 獲頒第 60 項專利，涵蓋其自主研發的 PLM-403 專用清洗劑。該清洗劑專為 SLA 與 DLP 列印的樹脂清洗步驟設計，旨在提供比異丙醇（IPA）更安全、更潔淨的替代方案。",
+      "why_it_matters": "解決光固化後處理中高度依賴易燃且揮發性高的異丙醇痛點，有助提升實驗室與車間作業安全。",
+      "tags": [
+        "後處理",
+        "材料",
+        "光固化",
+        "清洗劑"
+      ],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/339528/3d-printing-news-briefs-12-30-2026/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 21
+}
