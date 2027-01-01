@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:48:25.109Z",
+  "model": null,
+  "models": {
+    "editorial": null
+  },
+  "generation_mode": "basic-rss",
+  "title": "3D 列印每日情報｜2027-01-01",
+  "summary": "今日從 5 個公開 RSS／Atom 來源收集資訊。AI 整理暫不可用，以下按時間列出較新的候選消息（Unterminated string in JSON at position 3105 (line 65 column 107)）。",
+  "items": [
+    {
+      "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
+      "category": "硬件／產業",
+      "summary": "Screenshot \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?w=800\" /> With a cat that wreaks havoc on Christmas trees by climbing everywhere, [yesotech] set out to protect the tree by making it into a mobile robot . Complete with sim",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Resin"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/"
+        }
+      ]
+    },
+    {
+      "title": "3D printing resellers: the 2026 3DPI Awards shortlist",
+      "category": "硬件／產業",
+      "summary": "This year’s Value-added Reseller of the Year shortlist shows that a 3D printer purchase now involves much more than hardware. The ten finalists, 3DCRIAR, 3DGBIRE, AdvancedTek, GoEngineer, Mark3D, MatterHackers, Nota3D, Phillips Corporation, TriMech Group and Vision Miner, range f",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/3d-printing-resellers-the-2026-3dpi-awards-shortlist-290923/"
+        }
+      ]
+    },
+    {
+      "title": "Paper Cup Holds a Tune",
+      "category": "硬件／產業",
+      "summary": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup’s base is translated down the string to the other vessel, where that base vibrates and creates sound. [Takeshi Nishimu",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "Resin"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/"
+        }
+      ]
+    },
+    {
+      "title": "Texas A&M Turns Nickel Loss into a Tool for 3D Printing Nitinol",
+      "category": "應用／科研",
+      "summary": "Texas A&M University researchers have 3D printed a single nitinol part that moves in stages, with each section responding at its own temperature. The team believes it is the first demonstration of stepwise actuation in a single graded nitinol part. The approach could simplify dev",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/texas-am-turns-nickel-loss-into-a-tool-for-3d-printing-nitinol-290779/"
+        }
+      ]
+    },
+    {
+      "title": "German Researchers Cut Concrete Use by More Than 25% With Powder Bed 3D Printing",
+      "category": "材料",
+      "summary": "Germany’s Federal Institute for Materials Research and Testing (BAM) has built a pavilion from 3D printed concrete components to demonstrate a process that can use over 25% less material than solid parts. The structure stands on the institute’s own site and was presented on Decem",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/german-researchers-cut-concrete-use-by-more-than-25-with-powder-bed-3d-printing-290776/"
+        }
+      ]
+    },
+    {
+      "title": "6K Inc. to Go Public in $550M SPAC Merger to Fund Tennessee Battery Materials Plant",
+      "category": "材料",
+      "summary": "Advanced materials company 6K Inc. has signed a definitive agreement to merge with D. Boral Acquisition I Corp. (DBCA), a Nasdaq-listed special purpose acquisition company (SPAC). Announced on December 17, 2026, the deal assigns 6K an enterprise value of $550 million before the t",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [
+        "材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/6k-inc-to-go-public-in-550m-spac-merger-to-fund-tennessee-battery-materials-plant-290659/"
+        }
+      ]
+    },
+    {
+      "title": "Autonomous Warfare Part 2: Combined Arms Without Arms",
+      "category": "硬件／產業",
+      "summary": "Truly autonomous warfare, where in all theaters bot will battle bot, is quickly becoming a reality. In this series, we look at what may happen and what it means. Since the marriage of autonomous warfare and additive manufacturing is turning into a good one, with millions of drone",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3DPrint.com",
+          "uri": "https://3dprint.com/335926/autonomous-warfare-part-2-combined-arms-without-arms/"
+        }
+      ]
+    },
+    {
+      "title": "U.S. Navy 3D Prints Copper-Nickel Fittings Within 48 Hours for USS Gerald R. Ford Repair",
+      "category": "硬件／產業",
+      "summary": "The U.S. Navy has used additive manufacturing (AM) to produce 18 copper-nickel (CuNi) fittings for repairs to the chilled water piping system on the aircraft carrier USS Gerald R. Ford (CVN 78). The Navy Additive Manufacturing Center of Excellence (AM CoE) 3D printed fittings wit",
+      "why_it_matters": "本項為原始 RSS／Atom 資訊；Gemini 整理暫不可用，請按來源查看完整內容。",
+      "tags": [],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 25
+}
