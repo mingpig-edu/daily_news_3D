@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:29:15.393Z",
+  "model": "gemini-3.8-flash",
+  "models": {
+    "editorial": "gemini-3.8-flash"
+  },
+  "generation_mode": "rss-plus-gemini",
+  "title": "3D 列印每日情報：AI 建模與多工具頭硬件迎來新進展",
+  "summary": "2027年開年3D列印領域迎來多項突破：Anthropic 推出支援文字直出列印模型的 Claude 3D Builds；ELEGOO 預告將在 CES 推出 Saturn 5 Ultra 及首款換刀 FDM 機；科研方面，西北大學單步列印自感測人造肌肉，德州農工大學則攻克梯度形狀記憶合金列印技術。",
+  "items": [
+    {
+      "title": "Anthropic 推出 Claude 3D Builds 支援文字直接生成 3D 列印模型",
+      "category": "軟件",
+      "summary": "人工智能機構 Anthropic 正式推出測試版工具 Claude 3D Builds，用戶可透過純文字描述、相片、草圖或 CAD 檔案直接生成可供 3D 列印的模型。該工具以新類型 Artifact 的形式在 Claude 應用程式內運行，開放予 Pro、Max 及 Ultra 訂閱者使用，標榜使用者毋須具備任何 CAD 經驗。",
+      "why_it_matters": "大幅降低由創意概念轉化為可列印 3D 模型之門檻，加速生成式 AI 在桌面製造領域的實質應用。",
+      "tags": [
+        "Anthropic",
+        "Claude 3D Builds",
+        "生成式AI",
+        "3D建模",
+        "切片"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/"
+        }
+      ]
+    },
+    {
+      "title": "ELEGOO 將於 CES 2027 發表 Saturn 5 Ultra 及首款換刀 FDM 機",
+      "category": "硬件",
+      "summary": "3D 列印機廠商 ELEGOO 宣佈將於 1 月 6 日至 9 日於拉斯維加斯 CES 2027 首次參展，並正式發表新款桌面光固化系統 Saturn 5 Ultra。品牌亦將同場展出其首款支援換刀技術（tool-changing）的 FDM 機種 Centauri X Ultra，以及預覽一款尚未公開的旗艦產品。",
+      "why_it_matters": "消費級 3D 列印市場競爭加速，換刀多色/多材料技術及新一代光固化規格正快速推向普及。",
+      "tags": [
+        "ELEGOO",
+        "Saturn 5 Ultra",
+        "Centauri X Ultra",
+        "光固化",
+        "換刀系統"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/elegoo-to-launch-saturn-5-ultra-resin-3d-printer-at-ces-2027-290696/"
+        }
+      ]
+    },
+    {
+      "title": "西北大學成功研發單步 3D 列印自感測人造肌肉",
+      "category": "科研",
+      "summary": "美國西北大學工程團隊在學術期刊《Device》發表最新成果，成功開發出能在單一擠出步驟中同步印製軟外殼與液體電極的人造肌肉纖維。這種透明且呈麵條狀的纖維在施加電壓時可彎曲、拉伸及收縮，並能自主實時追蹤並反饋其運動狀態。",
+      "why_it_matters": "一體化成型技術免除了複雜組裝，為新一代軟體機械人與具感知能力的仿生義肢製造奠定基礎。",
+      "tags": [
+        "西北大學",
+        "人造肌肉",
+        "軟體機械人",
+        "單步成型",
+        "智能材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/northwestern-engineers-3d-print-self-sensing-artificial-muscles-in-one-step-290758/"
+        }
+      ]
+    },
+    {
+      "title": "德州農工大學精準控制成分損耗 3D 列印階梯式形狀記憶合金",
+      "category": "材料",
+      "summary": "德州農工大學研究人員在 3D 列印鎳鈦諾（Nitinol）過程中精準控制鎳成分的揮發損耗，首次成功在單一梯度合金部件上實現階梯式致動。部件各區段能在特定溫度下按序活動，毋須再依賴裝配多組不同零件即可達成複雜動作。",
+      "why_it_matters": "簡化了過往依賴多重組件拼接的機械結構，為軟體機械人及航空航天領域的一體化致動器帶來新方向。",
+      "tags": [
+        "德州農工大學",
+        "Nitinol",
+        "形狀記憶合金",
+        "金屬3D列印",
+        "梯度材料"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/texas-am-turns-nickel-loss-into-a-tool-for-3d-printing-nitinol-290779/"
+        }
+      ]
+    },
+    {
+      "title": "Titomic 獲 220 萬美元合約向烏克蘭供應 20 套金屬冷噴塗修復設備",
+      "category": "產業",
+      "summary": "澳洲工業級金屬增材製造商 Titomic 透過其荷蘭子公司接獲美國主要航天防務總承包商的訂單，總值 220 萬美元。該公司將於 2027 年向烏克蘭追加交付 20 套冷噴塗（Cold Spray）系統用於前線裝備維修，令其在烏克蘭運行的機組數量增加近兩倍。",
+      "why_it_matters": "證明冷噴塗金屬增材製造技術在國防應急維修與嚴苛前線工況中的實用價值與可靠性。",
+      "tags": [
+        "Titomic",
+        "冷噴塗",
+        "金屬增材製造",
+        "維修工程",
+        "國防應用"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700/"
+        }
+      ]
+    },
+    {
+      "title": "研究團隊開源可用入門 PLA 印製的超小型 XYZ 奈米定位器",
+      "category": "開源",
+      "summary": "研究者 Edwin En-Te Hwu 及其團隊針對高精度實驗需求，設計了一款尺寸僅 21 x 21 x 40 毫米的開源 XYZ 奈米級位移定位器。該裝置使用常規家用 3D 列印機以 PLA 印製結構件，結合釹磁鐵摩擦滑移驅動與壓電堆疊致動器，並以 Arduino Mega 控制板驅動波形訊號。",
+      "why_it_matters": "將價格昂貴的奈米級科研實驗儀器轉化為平民化開源方案，大幅降低精密儀器製作門檻。",
+      "tags": [
+        "開源硬件",
+        "奈米定位器",
+        "Arduino",
+        "PLA",
+        "精密儀器"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/"
+        }
+      ]
+    },
+    {
+      "title": "免費 Android 原生 CAD 應用 Blendy 發布",
+      "category": "軟件",
+      "summary": "開發者 Filip Polasik 推出針對 Android 系統的原生免費 CAD 應用程式 Blendy.app。不同於依賴網絡連線與帳號登入的 Tinkercad 等網頁工具，Blendy 是一套純本地運行的流動端實體建模軟件，讓創客在手機上即可直接完成基礎零件設計並匯出列印。",
+      "why_it_matters": "滿足創客隨時隨地離線建模的需求，提升手機裝置在 3D 列印初階設計工作流中的實用性。",
+      "tags": [
+        "Blendy",
+        "Android",
+        "流動端CAD",
+        "開源工具",
+        "離線建模"
+      ],
+      "sources": [
+        {
+          "title": "Hackaday",
+          "uri": "https://hackaday.com/2027/01/01/blendy-cad-for-android/"
+        }
+      ]
+    },
+    {
+      "title": "羅徹斯特理工學院繪製水凝膠生物列印圖譜加速人工器官研究",
+      "category": "科研",
+      "summary": "羅徹斯特理工學院（RIT）研究團隊正針對各類水凝膠生物材料在 3D 生物列印中的流變與力學行為進行全面量化測試。團隊期望建立一套標準化參考數據庫，為日後列印人造皮膚移植片、義肢以及人體器官組織提供可靠指引。",
+      "why_it_matters": "標準化數據集有助解決生物列印成型精度與細胞存活率難以預測的痛點，加速再生醫學落地。",
+      "tags": [
+        "RIT",
+        "生物列印",
+        "水凝膠",
+        "生物墨水",
+        "再生醫學"
+      ],
+      "sources": [
+        {
+          "title": "3D Printing Industry",
+          "uri": "https://3dprintingindustry.com/news/rit-researchers-map-bioink-performance-to-pave-the-way-for-3d-bioprinted-skin-prosthetics-and-organs-290522/"
+        }
+      ]
+    }
+  ],
+  "feed_status": [
+    {
+      "name": "3D Printing Industry",
+      "url": "https://3dprintingindustry.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "3DPrint.com",
+      "url": "https://3dprint.com/feed/",
+      "ok": true,
+      "items": 10,
+      "error": null
+    },
+    {
+      "name": "Bambu Lab Blog",
+      "url": "https://blog.bambulab.com/rss/",
+      "ok": true,
+      "items": 15,
+      "error": null
+    },
+    {
+      "name": "Prusa Blog",
+      "url": "https://blog.prusa3d.com/feed/",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "name": "Hackaday",
+      "url": "https://hackaday.com/blog/feed/",
+      "ok": true,
+      "items": 7,
+      "error": null
+    }
+  ],
+  "candidate_count": 23
+}
